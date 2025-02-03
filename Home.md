@@ -65,7 +65,7 @@ The goal of this lab is to learn to use a variety of lab equipment and measuring
 
 -For the second method, we used the position knob on the oscilloscope to scroll and find the horizontal difference between the maximum points on the wave. We recorded the initial position and final position and subtracted the values to obtain the frequency. We used the same knob and changed the setting to scroll about the y-axis to determine the amplitude.
 
--
+-For the third method, alter Cursor 1 to measure frequency. Record Value. Alter Cursor 
 
 
 
