@@ -19,13 +19,13 @@ Provide basic summary of steps performed in lab (**Do not copy and paste from la
 - We tinned the soldering iron.
 - We made contact of the soldering iron, the component to be soldered, and some solder. Below is a picture.
 
-![A test image](![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_1877.jpeg))
+![](![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_1877.jpeg))
 *Caption goes here*
 
 Or perhaps a nicer smaller, centered image like this (using html):
 <p align="center">
 <img width=50% src="
-![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_1877.jpeg)">
+![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_1877.jpg)">
 </p>
 <p align="center">
   <em>Caption goes here too</em>
@@ -44,23 +44,58 @@ This section deals with the method for obtaining your results. Make sure to be c
 * To measure the capacitance of the capacitor we used the DMM in mode X.
 
 # Test Results
-The results obtained for step 1.1 of this lab are shown in the table below.
+1. The results obtained for step 1.1 of this lab are shown in the table below.
 
 **Resistor Values Table**
-|Expected Value (&Omega;)|Measured Value (&Omega;)|Within Tolerance|
-|----------|----------|----------|
-|100K|99.89K|Yes|
-|21|45|No|
+|Color Code|Expected Value(&Omega;)|Maximum Resistance(&Omega;)|Minimum Resistance (&Omega;)|Measured Value (&Omega;)|Within Tolerance|
+|----------|----------|----------|----------|----------|----------|
+|Red,red,gold,gold|2.2|2.31|2.09|2.3|Yes|
+|Brown,green,brown,gold|150|157.5|142.5|149.8|Yes|
+|Orange,orange,red,gold|3300|3465|3135|3294|Yes|
+|Brown,black,blue,gold|10M|10.5M|9.5M|10.13M|Yes|
    
 2. The results obtained for step 1.2 of this lab are shown in the table below.
 
 **Capacitor Values Table**
-|Expected Value (&mu;F)|Measured Value (&mu;F)|Within Tolerance|
-|----------|----------|----------|
-|1|1.05|Yes|
-|0.0002|0.032|No|
+|Capacitor Type|Expected Value (F)|Maximum Value (F)|Minimum Value (F)|Measured Value (F)|Measured Linearly (F)|Within Tolerance|
+|----------|----------|----------|----------|----------|----------|----------|
+|Electrolytic|1 &mu;|1.2 &mu;|0.8 &mu;|1.11 &mu;|1.11 &mu;|Yes|
+|Electrolytic|10 &mu;|12 &mu;|8 &mu;|10.5 &mu;|10.5 &mu;|Yes|
+|Ceramic|1 n|1.1 n|0.9 n|1.38 n|1.38 n|No|
+|Ceramic|0.3 n|0.315 n|0.285 n|0.32 n|0.31 n|Yes|
 
-3. The code we wrote had several bugs but with some help we made it work. The values displayed for the sensor measurement were XX.XX for a physical distance of XX.XX
+3. The results obtained for step 1.3 for this lab are shown in the table below.
+
+**DC Power Supply Outputs of Main Port**
+|Displayed Output (V)|Measured Output (V)|
+|----------|----------|
+|1.5|1.5|
+|7|7|
+|12|12.01|
+
+**DC Power Supply Outputs of 12V Auxiliary Port**
+|Displayed Output (V)|Measured Output (V)|
+|----------|----------|
+|1.5|11.85|
+|7|11.85|
+|12|11.85|
+
+**DC Power Supply Outputs of 3.3/5V Auxiliary Port**
+|Displayed Output (V)|Measured Output (V)|
+|----------|----------|
+|1.5|3.388|
+|7|3.388|
+|12|3.388|
+
+4. The results obtained for step 1.4 for this lab are shown in the table below.
+
+**Amplitude and Frequency of Sine Wave of 10K&Omega; Resistor Connected to Function Generator**
+|Method|Frequency (kHz)|Amplitude (mV)|
+|----------|----------|----------|
+|"Counting Squares"|5|500|
+|Moveable Oscilloscope Cursor|5.102|512|
+|Oscilloscope Measurement Features|4.931|488|
+|DM Multimeter|4.926|345.2|
 
 # Discussion
 Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
