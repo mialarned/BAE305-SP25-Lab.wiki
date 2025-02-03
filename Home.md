@@ -1,7 +1,8 @@
 Welcome to the BAE305-SP25-Lab wiki!
 # Laboratory Report for Lab 1 of BAE305 Spring 2024
-# Lab 1 – Well-Equipped
+# Lab 1 – Knowing Your Instruments
 * By: Mia Larned and Cooper Correa 
+* February 3,2025
 
 # Summary
 Lab goal; summary of work performed; summary of outcome
@@ -37,7 +38,7 @@ Or perhaps a nicer smaller, centered image like this (using html):
 1. Fluke 87 V DMM
 2. Oscilloscope Tektronix TS2012
 3. Function Generator
-4. Power Supply
+4. DC Power Supply
 
 # Test Procedures
 This section deals with the method for obtaining your results. Make sure to be clear and concise such that a student next year can replicate the laboratory. How did you test the system to get your results.
@@ -96,6 +97,11 @@ We were able to measure all the resistors and found out that only R5's value was
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
 
 Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab.
+
+Do the instruments agree with the expected value?
+Does polarity affect the measurement of the electrolytic capacitor?
+Discussion Question 1: Do the instruments agree with each other? Why?
+Discussion Question 2: Do the instruments agree? Why?
 
 # Conclusion
 Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here (no complaints).
