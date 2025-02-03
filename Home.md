@@ -77,10 +77,6 @@ The goal of this lab is to learn to use a variety of lab equipment and measuring
 3. Function Generator
 4. DC Power Supply
 
-# Test Procedures
-This section deals with the method for obtaining your results. Make sure to be clear and concise such that a student next year can replicate the laboratory. How did you test the system to get your results.
-* To measure the equivalent resistance we placed the DMM in terminal X of R1 and terminal X on R3.
-* To measure the capacitance of the capacitor we used the DMM in mode X.
 
 # Test Results
 1. The results obtained for step 1.1 of this lab are shown in the table below.
