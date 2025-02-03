@@ -19,13 +19,12 @@ Provide basic summary of steps performed in lab (**Do not copy and paste from la
 - We tinned the soldering iron.
 - We made contact of the soldering iron, the component to be soldered, and some solder. Below is a picture.
 
-![](![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_1877.jpeg))
-*Caption goes here*
 
+![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_1877.jpeg)
+*Caption goes here*
 Or perhaps a nicer smaller, centered image like this (using html):
 <p align="center">
-<img width=50% src="
-![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_1877.jpg)">
+<img width=50% src="!>
 </p>
 <p align="center">
   <em>Caption goes here too</em>
