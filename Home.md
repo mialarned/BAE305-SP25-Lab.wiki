@@ -8,33 +8,65 @@ Welcome to the BAE305-SP25-Lab wiki!
 The goal of this lab is to learn to use a variety of lab equipment and measuring devices. We became familiar with the Oscilloscope, Function Generator, D.C. Power Supply, and the digital multimeter. Additionally, we were introduced to GitHub, the lab report formatting application that will be utilized for the remainder of the semester. We measured resistances of a variety of resistors using the multimeter. We also measured the capacitance of four different capacitors using the multimeter. Then, we measured the output voltages of the D.C. Power Supply through attaching the leads to the multimeter and comparing our results to that of the display of the power supply. We, then, connected a resistor to the function generator and recorded the amplitude and frequency of the sinusoidal wave shown on the oscilloscope. We observed these parameters using four different methods: "counting squares," using the oscilloscope's cursor, using measurement features on the oscilloscope, and using the multimeter. Finally, we participated in an introductory course to learn about GitHub and created a repository within our accounts to store the lab reports. This report is stored in this repository as a wiki. While measuring the resistors and capacitors, we found that their expected values were consistent with what we had measured. We also found that the D.C. Power Supply produced the output voltage that it was expected to. As we used each of the four methods to find amplitude and frequency of the sine wave, we found that the visual methods were the least accurate and yielded significant error. This reinforced our usage of the systems' features in order to collect representative data. 
 
 # Materials
-4 Different Resistors, 4 Different Capacitors
+4 Different Resistors,One 10K&Omega; Resistor, 4 Different Capacitors
 
 # Assembly Procedures
-Provide basic summary of steps performed in lab (**Do not copy and paste from lab assignment.**) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
 
-1. What *YOU* did. How *YOU* did it.
-2. We solder the resistors to a solder bread board.
-- We set the temperature of the soldering iron to 700 &deg;C.
-- We tinned the soldering iron.
-- We made contact of the soldering iron, the component to be soldered, and some solder. Below is a picture.
+1. We measure the resistance of each of the 4 resistors.
 
+-We connected the multimeter's leads to either side of the resistor, as the picture below shows. 
+
+-We ensured that the multimeter was on the appropriate setting to measure resistance in Ohms.
 
 ![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_1877.jpeg)
 <p align="center">
-*Caption goes here*
+*This picture illustrates how we measured the resistance of a resistor.*
+
+2. We measure the capacitance of each of the 4 capacitors.
+
+-We connected the multimeter's leads to either side of the capacitor, as the picture below shows. 
+
+-We ensured that the multimeter was on the appropriate setting to measure capacitance in Farads.
+
 
 ![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_1880.jpeg)
 <p align="center">
-*Caption goes here*
+*This image shows how we measured capacitance across the capacitor*
+
+-In order to account for polarity, we also recorded the capacitance with the following orientation and noted any difference in value.
 
 ![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_1879.jpeg)
 <p align="center">
-*Caption goes here*
+*This image shows an alternative way we measured capacitance so we could understand if the difference would affect our results*
+
+3. We measure the output voltage of the DC Power Supply.
+
+-We connect the leads of the DC Power Supply to the leads of the multimeter.
+
+-We ensure that the settings of the multimeter aligned with the value we were measuring, voltage.
+
+-We use the knob of the power supply to obtain desired voltage output (1.5V, 7V, 12V) and record the corresponding voltage measured by the multimeter.
+
+-We repeat this process with each different auxiliary port, 12V and 3.33/5V, and record the data. 
 
 ![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_1878.jpeg)"
 <p align="center">
-*Caption goes here*
+*This image shows us measuring the output voltage of the DC power supply of the 3.3/5 V auxiliary port*
+
+4. We determine the amplitude and frequency of the sine wave on the oscilloscope display.
+
+-From the previous set up, we connect the 10k&Omega; Resistor to the output of the function generator.
+
+-We adjust the function generator's settings to produce 2kHz sine wave of maximum amplitude.
+
+-For the first method, we count the squares, on the grid of the oscilloscope, horizontally between the two maximum points. We record this number as the frequency. Then, we count the squares vertically, from the axis to the maximum point. We record this number as the amplitude.
+
+-We record the dimensions of the squares, so we can estimate both values.
+
+-For the second method, we used the position knob on the oscilloscope to scroll and find the horizontal difference between the maximum points on the wave. We recorded the initial position and final position and subtracted the values to obtain the frequency. We used the same knob and changed the setting to scroll about the y-axis to determine the amplitude.
+
+-
+
 
 
 # Test Equipment
