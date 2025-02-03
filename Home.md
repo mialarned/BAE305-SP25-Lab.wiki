@@ -1,7 +1,7 @@
 Welcome to the BAE305-SP25-Lab wiki!
 # Laboratory Report for Lab 1 of BAE305 Spring 2024
 # Lab 1 – Well-Equipped
-* By: Brynn Cooper and Elizabeth Frericks 
+* By: Mia Larned and Cooper Correa 
 
 # Summary
 Lab goal; summary of work performed; summary of outcome
