@@ -21,14 +21,14 @@ Provide basic summary of steps performed in lab (**Do not copy and paste from la
 
 
 ![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_1877.jpeg)
+<p align="center">
 *Caption goes here*
-Or perhaps a nicer smaller, centered image like this (using html):
+
+![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_1878.jpeg)">
+
 <p align="center">
-<img width=50% src="!>
-</p>
-<p align="center">
-  <em>Caption goes here too</em>
-</p>
+*Caption goes here*
+
 
 
 # Test Equipment
