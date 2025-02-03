@@ -29,6 +29,11 @@ Provide basic summary of steps performed in lab (**Do not copy and paste from la
 <p align="center">
 *Caption goes here*
 
+![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_1879.jpeg)
+<p align="center">
+*Caption goes here*
+
+
 
 
 # Test Equipment
