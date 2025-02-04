@@ -133,21 +133,9 @@ The goal of this lab is to learn to use a variety of lab equipment and measuring
 |DM Multimeter|4.926|345.2|
 
 # Discussion
-Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
+The DMM and the DC power supply agree with each other as the difference between the instruments was consistently less than 5% over the trials. Due to this, it can be determined that that the two are in agreement. Similarly, the oscilloscope and the DMM were also in agreement with each other. Conversion is required to determine this however as the DMM measures in RMS voltage and the oscilloscope measures peak-to-peak. Still, the instruments align. Lastly, the polarity does not affect the measurement of the capacitors as the measuring device does not administer enough voltage to affect the capacitors.
 
-We were able to measure all the resistors and found out that only R5's value was not whithin the tolerance as shown in table X
-
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
-
-Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab.
-
-Do the instruments agree with the expected value?
-Does polarity affect the measurement of the electrolytic capacitor?
-Discussion Question 1: Do the instruments agree with each other? Why?
-Discussion Question 2: Do the instruments agree? Why?
 
 # Conclusion
-Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here (no complaints).
+This lab allows for the completion of several tasks to utilize electronic testing equipment, understanding units, values, and tolerances of electronic equipment, and discovering capabilities and limits of the instruments and equipment. Testing found that resistors used were in tolerance, instruments agreed with each other with little discrepancy, and that there are different techniques that can cause slight variance in the readings of the measurements from the instruments. Overall, this lab proved to be useful in learning the important instruments and electrical components provided in a circuits lab, allowing this team to be successful in future lab endeavors. 
 
-In summary, we measured the resistance using the DMM we found out that most of the resistors fell within the tolerance.
-We also used a sensor and an Arduino controller to read a physical value. The error was acceptable/ too large. I think the resistance and capacitance measurements were long and repetitive, a better use of this time would have been to use the mathematical options of the oscilloscope.
