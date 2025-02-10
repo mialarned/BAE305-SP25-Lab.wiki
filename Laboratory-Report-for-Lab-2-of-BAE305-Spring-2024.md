@@ -24,15 +24,15 @@ Solder Protoboard, Solder, One Soldering Station, One 1K&Omega; Resistor, Two 2.
 
 1. b) The series circuit is built by soldering resistors and wires in place in a solder protoboard.
 
--One 1K&Omega resistor, one 2.2K&Omega resistor, and one 5.1K&Omega resistor are connected in series on the protoboard with the majority of their ends leading out the back of the protoboard.
+-One 1KΩ resistor, one 2.2KΩ resistor, and one 5.1KΩ resistor are connected in series on the protoboard with the majority of their ends leading out the back of the protoboard.
 
--The beginning of the 2.2K&Omega resistor is connected to the positive labeled lane of the protoboard and the end of the 5.1K&Omega is connected to the negative labeled lane of the protoboard.
+-The beginning of the 2.2KΩ resistor is connected to the positive labeled lane of the protoboard and the end of the 5.1KΩ is connected to the negative labeled lane of the protoboard.
 
 -One set of wires stick out of the positive and negative labeled lanes on the protoboard to allow connection to the DC power supply.
 
 -The ends of the resistors and wires that stick out of the back of the protoboard are then soldered in place using the soldering station and solder.
 
-1.1 The created series circuit is measured for voltage drop and current.
+1.1. The created series circuit is measured for voltage drop and current.
 
 -The DMM is used to measure voltage drop across resistors by placing the leads at the ends of each resistor. 
 
