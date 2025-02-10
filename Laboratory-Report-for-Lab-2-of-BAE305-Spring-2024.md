@@ -56,13 +56,17 @@ Solder Protoboard, Solder, One Soldering Station, One 1K&Omega; Resistor, Two 2.
 <p align="center">
 *This image shows our parallel circuit*
 
-2.1 The currents of the different labels on the circuit shown below are measured.
+2.1 The currents of the different labels on the circuit are measured.
+
+-The DC power supply is connected to the DMM to verify that the DCPS is withing .1V of the stated voltage.
 
 -The DMM is connected in series between each of the nodes to measure the current at that label in the circuit.
 
 2.2 The voltage drops across the resistors in the circuit are measured.
 
--
+-The leads of the DMM are connected to the ends of each resistor in the circuit to measure their voltage drop.
+
+2.3 
 
 
 
