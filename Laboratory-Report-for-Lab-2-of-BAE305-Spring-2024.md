@@ -14,13 +14,9 @@ Solder Protoboard, Solder, One Soldering Station, One 1K&Omega; Resistor, Two 2.
 
 1. a) Verify the three resistor values in the series circuit Using the DMM.
 
--The multimeter's leads is connected to both sides of each resistor, as the picture below shows. 
+-The multimeter's leads is connected to both sides of each resistor.
 
 -It is ensured that the multimeter was on the appropriate setting to measure resistance in Ohms.
-
-![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_1877.jpeg)
-<p align="center">
-*This picture illustrates how we measured the resistance of a resistor.*
 
 1. b) The series circuit is built by soldering resistors and wires in place in a solder protoboard.
 
@@ -46,13 +42,15 @@ Solder Protoboard, Solder, One Soldering Station, One 1K&Omega; Resistor, Two 2.
 
 2. b) The parallel circuit is built by placing wires and resistors in a prototyping breadboard.
 
--One 4.7KΩ resistor, one 6.8KΩ resistor, one 15KΩ resistor, one 220KΩ resistor, and one 2.2KΩ resistor 
+-One 4.7KΩ resistor is placed at the beginning node of the 6.8KΩ and 15KΩ resistor that are in series with one another and in parallel with one 220KΩ resistor and one 2.2KΩ resistor.
 
--The beginning of the 2.2KΩ resistor is connected to the positive labeled lane of the protoboard and the end of the 5.1KΩ is connected to the negative labeled lane of the protoboard.
+-The beginning of the 4.7KΩ resistor is connected to the positive labeled lane of the breadboard and the lane of the end of the 15KΩ resistor is connected to the negative labeled lane of the breadboard via wire.
 
--One set of wires stick out of the positive and negative labeled lanes on the protoboard to allow connection to the DC power supply.
+-One set of wires stick out of the positive and negative labeled lanes on the breadboard that are connected to the resistors to allow connection to the DC power supply.
 
--The ends of the resistors and wires that stick out of the back of the protoboard are then soldered in place using the soldering station and solder.
+2.1 The currents of the different labels on the circuit shown below are measured.
+
+-The DMM is connected in series between each of the nodes to measure the current at that label in the circuit.
 
 
 
