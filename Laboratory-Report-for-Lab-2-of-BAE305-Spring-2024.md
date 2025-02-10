@@ -20,7 +20,7 @@ Solder Protoboard, Solder, One Soldering Station, One 1K&Omega; Resistor, Two 2.
 
 1. b) The series circuit is built by soldering resistors and wires in place in a solder protoboard.
 
-![](https://raw.githubusercontent.com/mialarned/BAE305-SP25-Lab/refs/heads/main/IMG_2019%202.HEIC)
+![](https://raw.githubusercontent.com/mialarned/BAE305-SP25-Lab/refs/heads/main/IMG_1964.HEIC)
 <p align="center">
 *This image shows us soldering components to our protoboard*
 
