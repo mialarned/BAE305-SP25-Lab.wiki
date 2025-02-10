@@ -38,13 +38,22 @@ Solder Protoboard, Solder, One Soldering Station, One 1K&Omega; Resistor, Two 2.
 
 -The DMM is connected in series in the circuit by connecting one lead to the end of one wire sticking out of the board and the other lead to the DC power supply to measure current.
 
-2. Verify the five resistor values in the series circuit Using the DMM.
+2. a) Verify the five resistor values in the series circuit Using the DMM.
 
 -The multimeter's leads is connected to both sides of each resistor.
 
 -It is ensured that the multimeter was on the appropriate setting to measure resistance in Ohms.
 
-2.1
+2. b) The parallel circuit is built by placing wires and resistors in a prototyping breadboard.
+
+-One 4.7KΩ resistor, one 6.8KΩ resistor, one 15KΩ resistor, one 220KΩ resistor, and one 2.2KΩ resistor 
+
+-The beginning of the 2.2KΩ resistor is connected to the positive labeled lane of the protoboard and the end of the 5.1KΩ is connected to the negative labeled lane of the protoboard.
+
+-One set of wires stick out of the positive and negative labeled lanes on the protoboard to allow connection to the DC power supply.
+
+-The ends of the resistors and wires that stick out of the back of the protoboard are then soldered in place using the soldering station and solder.
+
 
 
 
