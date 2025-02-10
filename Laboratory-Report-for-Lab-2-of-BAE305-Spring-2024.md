@@ -8,7 +8,7 @@ Welcome to the BAE305-SP25-Lab wiki!
 The goal of this lab is to learn to use a variety of lab equipment and measuring devices. We became familiar with the Oscilloscope, Function Generator, D.C. Power Supply, and the digital multimeter. Additionally, we were introduced to GitHub, the lab report formatting application that will be utilized for the remainder of the semester. We measured resistances of a variety of resistors using the multimeter. We also measured the capacitance of four different capacitors using the multimeter. Then, we measured the output voltages of the D.C. Power Supply through attaching the leads to the multimeter and comparing our results to that of the display of the power supply. We, then, connected a resistor to the function generator and recorded the amplitude and frequency of the sinusoidal wave shown on the oscilloscope. We observed these parameters using four different methods: "counting squares," using the oscilloscope's cursor, using measurement features on the oscilloscope, and using the multimeter. Finally, we participated in an introductory course to learn about GitHub and created a repository within our accounts to store the lab reports. This report is stored in this repository as a wiki. While measuring the resistors and capacitors, we found that their expected values were consistent with what we had measured. We also found that the D.C. Power Supply produced the output voltage that it was expected to. As we used each of the four methods to find amplitude and frequency of the sine wave, we found that the visual methods were the least accurate and yielded significant error. This reinforced our usage of the systems' features in order to collect representative data. 
 
 # Materials
-Digital Multimeter, DC Power Supply, Solder Protoboard, Solder, One Soldering Station, One 1K&Omega; Resistor, Two 2.2K&Omega; Resistor, One 5.1K&Omega; Resistor, One 4.7K&Omega; Resistor, One 6.8K&Omega; Resistor, One 15K&Omega; Resistor, One 220K&Omega; Resistor
+Solder Protoboard, Solder, One Soldering Station, One 1K&Omega; Resistor, Two 2.2K&Omega; Resistor, One 5.1K&Omega; Resistor, One 4.7K&Omega; Resistor, One 6.8K&Omega; Resistor, One 15K&Omega; Resistor, One 220K&Omega; Resistor
 
 # Assembly Procedures
 
@@ -32,45 +32,20 @@ Digital Multimeter, DC Power Supply, Solder Protoboard, Solder, One Soldering St
 
 -The ends of the resistors and wires that stick out of the back of the protoboard are then soldered in place using the soldering station and solder.
 
-2. a.) 
+1.1 The created series circuit is measured for voltage drop and current.
 
+-The DMM is used to measure voltage drop across resistors by placing the leads at the ends of each resistor. 
 
+-The DMM is connected in series in the circuit by connecting one lead to the end of one wire sticking out of the board and the other lead to the DC power supply to measure current.
 
+2. Verify the five resistor values in the series circuit Using the DMM.
 
+-The multimeter's leads is connected to both sides of each resistor.
 
+-It is ensured that the multimeter was on the appropriate setting to measure resistance in Ohms.
 
+2.1
 
-
-
-3. We measure the output voltage of the DC Power Supply.
-
--We connect the leads of the DC Power Supply to the leads of the multimeter.
-
--We ensure that the settings of the multimeter aligned with the value we were measuring, voltage.
-
--We use the knob of the power supply to obtain desired voltage output (1.5V, 7V, 12V) and record the corresponding voltage measured by the multimeter.
-
--We repeat this process with each different auxiliary port, 12V and 3.33/5V, and record the data. 
-
-![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_1878.jpeg)"
-<p align="center">
-*This image shows us measuring the output voltage of the DC power supply of the 3.3/5 V auxiliary port*
-
-4. We determine the amplitude and frequency of the sine wave on the oscilloscope display.
-
--From the previous set up, we connect the 10k&Omega; Resistor to the output of the function generator.
-
--We adjust the function generator's settings to produce 2kHz sine wave of maximum amplitude.
-
--For the first method, we count the squares, on the grid of the oscilloscope, horizontally between the two maximum points. We record this number as the frequency. Then, we count the squares vertically, from the axis to the maximum point. We record this number as the amplitude.
-
--We record the dimensions of the squares, so we can estimate both values.
-
--For the second method, we used the position knob on the oscilloscope to scroll and find the horizontal difference between the maximum points on the wave. We recorded the initial position and final position and subtracted the values to obtain the frequency. We used the same knob and changed the setting to scroll about the y-axis to determine the amplitude.
-
--For the third method, alter Cursor 1 to measure frequency. Record Value. Alter Cursor 1 to Max in order to record the amplitude.
-
--For the fourth method, connect the DMM and utilize to the range and min max button to collect the frequency and amplitude values.
 
 
 
