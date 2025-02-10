@@ -30,8 +30,7 @@ Solder Protoboard, Solder, One Soldering Station, One 1K&Omega; Resistor, Two 2.
 
 ![](https://raw.githubusercontent.com/mialarned/BAE305-SP25-Lab/refs/heads/main/IMG_2019%202.HEIC)
 <p align="center">
-*This image shows our parallel circuit*
-https://raw.githubusercontent.com/mialarned/BAE305-SP25-Lab/refs/heads/main/IMG_2019%202.HEIC
+*This image shows our series circuit*
 
 1.1. The created series circuit is measured for voltage drop and current.
 
@@ -52,6 +51,10 @@ https://raw.githubusercontent.com/mialarned/BAE305-SP25-Lab/refs/heads/main/IMG_
 -The beginning of the 4.7KΩ resistor is connected to the positive labeled lane of the breadboard and the lane of the end of the 15KΩ resistor is connected to the negative labeled lane of the breadboard via wire.
 
 -One set of wires stick out of the positive and negative labeled lanes on the breadboard that are connected to the resistors to allow connection to the DC power supply.
+
+![](https://raw.githubusercontent.com/mialarned/BAE305-SP25-Lab/refs/heads/main/IMG_2019%202.HEIC)
+<p align="center">
+*This image shows our parallel circuit*
 
 2.1 The currents of the different labels on the circuit shown below are measured.
 
