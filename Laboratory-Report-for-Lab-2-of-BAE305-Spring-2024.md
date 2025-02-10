@@ -5,7 +5,7 @@ Welcome to the BAE305-SP25-Lab wiki!
 * February 10,2025
 
 # Summary
-The goal of this lab is to test Kirchhoff's Voltage and Current Laws in order to determine their accuracy. Because we utilize these laws regularly in our courses, it is important to prove or disprove the plausibility of the applications. We did this by constructing a series and parallel circuit, and measuring voltage and current in order to compare the measured values to our calculations. We also were introduced to soldering and used it to build our series circuit. Additionally, we tested the Thevenin and Norton theorems through comparing calculated values for Thevenin resistance, voltage and Norton current to that of which we measured when removing the load. Although our answers were relatively consistent with Kirchoff’s laws, our lab results suggested that the equations are not 100% accurate and it is important to understand their limitations. Therefore, as the laws provide accurate estimates they are not exactly the same.
+The goal of this lab is to test Kirchhoff's Voltage and Current Laws in order to determine their accuracy. Because we utilize these laws regularly in our courses, it is important to prove or disprove the plausibility of the applications. We did this by constructing a series and parallel circuit, and measuring voltage and current in order to compare the measured values to our calculations. We also were introduced to soldering and used it to build our series circuit. Additionally, we tested the Thevenin and Norton theorems through comparing calculated values for Thevenin resistance, voltage and Norton current to that of which we measured when removing the load. Our results validate the laws and theorems as there is little difference between calculated values and those measured. This reiterates the prevalence of these laws, even with relatively small errors attributed to our own errors. 
 
 # Materials
 Solder Protoboard, Solder, One Soldering Station, One 1K&Omega; Resistor, Two 2.2K&Omega; Resistor, One 5.1K&Omega; Resistor, One 4.7K&Omega; Resistor, One 6.8K&Omega; Resistor, One 15K&Omega; Resistor, One 220K&Omega; Resistor
@@ -146,15 +146,14 @@ Solder Protoboard, Solder, One Soldering Station, One 1K&Omega; Resistor, Two 2.
 
 
 # Discussion
-Discussion Question 1: Are the measured currents in agreement with Kirchhoff’s Current Law?
-Discussion Question 2: Compare the measured values and the calculated values. Are these in
-agreement with Kirchhoff’s Voltage Law?
+Kirchhoff's Current Law states that the currents flowing into a given node are equal in magnitude to the currents flowing out of the node. According to our measured values, I1 is going into the node with 1.84 mA and the other currents are leaving the node with a cumulative 1.85 mA current. This results in an error of 0.1 mA. Because of the minimal discrepancy, our measured values are in agreement with Kirchhoff's Current Law. Kirchhoff's Voltage Law states that the sum of voltage drops across all components within a circuit is zero. The table developed in Part 2.2 shows the measured and calculated values of voltage drops across each component in the circuit. Our measured and calculated values are relatively close with the highest difference being only 0.3786 V. However, when the s
+
 Discussion Question 3: Calculate the power delivered by the power supply and the power
 dissipated by every resistor. Is the power delivered by the power supply equal to the total power
 dissipated?
-Discussion Question 4: Using circuit analysis, calculate RTH, IN, and VTH, and compare them with
-the measured values. Are the calculated values in agreement with the measured values?
+We calculated RTH, IN, and VTH using the Thevenin-Norton theorems. We calculated values of 3.799 K&Omega;, 2.553 mA, and 9.701 V, respectively. We measured values of 3.777 K&Omega;, 2.58 mA, and 9.66 V. Therefore our measured and calculated values show little error. The largest difference is 0.041 V corresponding to VTH. Although there is minimal differences between these values, we accredit it to errors in equipment, non-ideal components, and user errors that we may have made unintentionally. 
+
 
 
 # Conclusion
-This lab allows for the completion of several tasks to utilize electronic testing equipment, understanding units, values, and tolerances of electronic equipment, and discovering capabilities and limits of the instruments and equipment. Testing found that resistors used were in tolerance, instruments agreed with each other with little discrepancy, and that there are different techniques that can cause slight variance in the readings of the measurements from the instruments. Overall, this lab proved to be useful in learning the important instruments and electrical components provided in a circuits lab, allowing this team to be successful in future lab endeavors. 
+In this lab, we successfully measured the voltages and currents in both a self-soldered series circuit and a parallel circuit to verify Kirchhoff’s Voltage Law (KVL), Kirchhoff’s Current Law (KCL), and the principles of Thevenin’s and Norton’s theorems. The experimental results aligned well with the theoretical predictions, validating these fundamental circuit analysis methods. There were minimal differences between our measured values and those calculated with the various laws and theorems. However, we attribute these discrepancies to non-ideal circuit components, equipment, and user error. We developed useful essential soldering skills that will be prevalent in our future courses and careers, while understanding and verifying the laws and theorems that are emphasized in our class work.  
