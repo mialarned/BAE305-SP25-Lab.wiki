@@ -12,7 +12,7 @@ Digital Multimeter, DC Power Supply, Solder Protoboard, Solder, One Soldering St
 
 # Assembly Procedures
 
-1. Verify the three resistor values in the series circuit Using the DMM.
+1. a) Verify the three resistor values in the series circuit Using the DMM.
 
 -The multimeter's leads is connected to both sides of each resistor, as the picture below shows. 
 
@@ -22,7 +22,7 @@ Digital Multimeter, DC Power Supply, Solder Protoboard, Solder, One Soldering St
 <p align="center">
 *This picture illustrates how we measured the resistance of a resistor.*
 
-2. The series circuit shown below is built by soldering resistors and wires in place in a solder protoboard.
+1. b) The series circuit is built by soldering resistors and wires in place in a solder protoboard.
 
 -One 1K&Omega resistor, one 2.2K&Omega resistor, and one 5.1K&Omega resistor are connected in series on the protoboard with the majority of their ends leading out the back of the protoboard.
 
@@ -31,6 +31,8 @@ Digital Multimeter, DC Power Supply, Solder Protoboard, Solder, One Soldering St
 -One set of wires stick out of the positive and negative labeled lanes on the protoboard to allow connection to the DC power supply.
 
 -The ends of the resistors and wires that stick out of the back of the protoboard are then soldered in place using the soldering station and solder.
+
+2. a.) 
 
 
 
