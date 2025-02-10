@@ -20,6 +20,10 @@ Solder Protoboard, Solder, One Soldering Station, One 1K&Omega; Resistor, Two 2.
 
 1. b) The series circuit is built by soldering resistors and wires in place in a solder protoboard.
 
+![](https://raw.githubusercontent.com/mialarned/BAE305-SP25-Lab/refs/heads/main/IMG_2019%202.HEIC)
+<p align="center">
+*This image shows us soldering components to our protoboard*
+
 -One 1KΩ resistor, one 2.2KΩ resistor, and one 5.1KΩ resistor are connected in series on the protoboard with the majority of their ends leading out the back of the protoboard.
 
 -The beginning of the 2.2KΩ resistor is connected to the positive labeled lane of the protoboard and the end of the 5.1KΩ is connected to the negative labeled lane of the protoboard.
@@ -58,7 +62,11 @@ Solder Protoboard, Solder, One Soldering Station, One 1K&Omega; Resistor, Two 2.
 
 2.1 The currents of the different labels on the circuit are measured.
 
--The DC power supply is connected to the DMM to verify that the DCPS is withing .1V of the stated voltage.
+-The DC power supply is connected to the DMM to verify that the DCPS is within .1V of the stated voltage.
+
+![](https://raw.githubusercontent.com/mialarned/BAE305-SP25-Lab/refs/heads/main/IMG_2019%202.HEIC)
+<p align="center">
+*This image shows the DC power supply being within 0.1V of the DMM measurement*
 
 -The DMM is connected in series between each of the nodes to measure the current at that label in the circuit.
 
