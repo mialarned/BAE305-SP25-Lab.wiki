@@ -52,6 +52,10 @@ Solder Protoboard, Solder, One Soldering Station, One 1K&Omega; Resistor, Two 2.
 
 -The DMM is connected in series between each of the nodes to measure the current at that label in the circuit.
 
+2.2 The voltage drops across the resistors in the circuit are measured.
+
+-
+
 
 
 
