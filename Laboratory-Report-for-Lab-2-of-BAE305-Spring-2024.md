@@ -34,7 +34,7 @@ Solder Protoboard, Solder, One Soldering Station, One 1K&Omega; Resistor, Two 2.
 
 ![](https://raw.githubusercontent.com/mialarned/BAE305-SP25-Lab/refs/heads/main/IMG_2018.heic)
 <p align="center">
-*This image shows our series circuit*
+*This image shows our series circuit from our Lab 2 Manual written by Carlos Jarro*
 
 1.1. The created series circuit is measured for voltage drop and current.
 
@@ -58,13 +58,13 @@ Solder Protoboard, Solder, One Soldering Station, One 1K&Omega; Resistor, Two 2.
 
 ![](https://raw.githubusercontent.com/mialarned/BAE305-SP25-Lab/refs/heads/main/IMG_2019%202.HEIC)
 <p align="center">
-*This image shows our parallel circuit*
+*This image shows our parallel circuit, from our Lab 2 Manual written by Carlos Jarro*
 
 2.1 The currents of the different labels on the circuit are measured.
 
 -The DC power supply is connected to the DMM to verify that the DCPS is within .1V of the stated voltage.
 
-![](https://raw.githubusercontent.com/mialarned/BAE305-SP25-Lab/refs/heads/main/IMG_2019%202.HEIC)
+![](https://raw.githubusercontent.com/mialarned/BAE305-SP25-Lab/refs/heads/main/IMG_1965.HEIC)
 <p align="center">
 *This image shows the DC power supply being within 0.1V of the DMM measurement*
 
