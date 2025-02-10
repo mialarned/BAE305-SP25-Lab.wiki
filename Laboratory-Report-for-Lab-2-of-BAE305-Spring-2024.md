@@ -12,9 +12,9 @@ Digital Multimeter, DC Power Supply, Solder Protoboard, Solder, One Soldering St
 
 # Assembly Procedures
 
-1. We measure the resistance of each of the 4 resistors.
+1. Verify the Three Resistor Values in the series circuit Using the DMM.
 
--We connected the multimeter's leads to either side of the resistor, as the picture below shows. 
+-The multimeter's leads is connected to both sides of each resistor, as the picture below shows. 
 
 -We ensured that the multimeter was on the appropriate setting to measure resistance in Ohms.
 
@@ -22,11 +22,7 @@ Digital Multimeter, DC Power Supply, Solder Protoboard, Solder, One Soldering St
 <p align="center">
 *This picture illustrates how we measured the resistance of a resistor.*
 
-2. We measure the capacitance of each of the 4 capacitors.
 
--We connected the multimeter's leads to either side of the capacitor, as the picture below shows. 
-
--We ensured that the multimeter was on the appropriate setting to measure capacitance in Farads.
 
 
 ![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_1880.jpeg)
