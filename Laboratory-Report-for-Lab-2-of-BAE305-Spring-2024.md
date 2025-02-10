@@ -28,6 +28,8 @@ Solder Protoboard, Solder, One Soldering Station, One 1K&Omega; Resistor, Two 2.
 
 -The ends of the resistors and wires that stick out of the back of the protoboard are then soldered in place using the soldering station and solder.
 
+https://raw.githubusercontent.com/mialarned/BAE305-SP25-Lab/refs/heads/main/IMG_2019%202.HEIC
+
 1.1. The created series circuit is measured for voltage drop and current.
 
 -The DMM is used to measure voltage drop across resistors by placing the leads at the ends of each resistor. 
