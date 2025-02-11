@@ -76,7 +76,7 @@ Solder Protoboard, Solder, One Soldering Station, One 1K&Omega; Resistor, Two 2.
 
 2.3 Remove R5 and replace the DCPS with one wire to join the end of R1 with the end of R3 to measure Norton equivalent current.
 
--The DMM is switched to become ab Ohm meter to measure the equivalent resistance for the whole circuit.
+-The DMM is switched to become an Ohm meter to measure the equivalent resistance for the whole circuit.
 
 # Test Equipment
 1. Fluke 87 V DMM
