@@ -74,16 +74,13 @@ Solder Protoboard, Solder, One Soldering Station, One 1K&Omega; Resistor, Two 2.
 
 -The leads of the DMM are connected to the ends of each resistor in the circuit to measure their voltage drop.
 
-2.3 
+2.3 Remove R5 and replace the DCPS with one wire to join the end of R1 with the end of R3 to measure Norton equivalent current.
 
-
-
-
+-The DMM is switched to become ab Ohm meter to measure the equivalent resistance for the whole circuit.
 
 # Test Equipment
 1. Fluke 87 V DMM
 4. DC Power Supply
-
 
 # Test Results
 1. The table below shows the verification of resistor values using the DMM for Part 1.
@@ -146,14 +143,11 @@ Solder Protoboard, Solder, One Soldering Station, One 1K&Omega; Resistor, Two 2.
 
 
 # Discussion
-Kirchhoff's Current Law states that the currents flowing into a given node are equal in magnitude to the currents flowing out of the node. According to our measured values, I1 is going into the node with 1.84 mA and the other currents are leaving the node with a cumulative 1.85 mA current. This results in an error of 0.1 mA. Because of the minimal discrepancy, our measured values are in agreement with Kirchhoff's Current Law. Kirchhoff's Voltage Law states that the sum of voltage drops across all components within a circuit is zero. The table developed in Part 2.2 shows the measured and calculated values of voltage drops across each component in the circuit. Our measured and calculated values are relatively close with the highest difference being only 0.3786 V. However, when the s
+Kirchhoff's Current Law states that the currents flowing into a given node are equal in magnitude to the currents flowing out of the node. According to our measured values, I1 is going into the node with 1.84 mA and the other currents are leaving the node with a cumulative 1.85 mA current. This results in an error of 0.1 mA. Because of the minimal discrepancy, our measured values are in agreement with Kirchhoff's Current Law. Kirchhoff's Voltage Law states that the sum of voltage drops across all components within a circuit is zero. The table developed in Part 2.2 shows the measured and calculated values of voltage drops across each component in the circuit. Our measured and calculated values are relatively close with the highest difference being only 0.3786 V.
 
-Discussion Question 3: Calculate the power delivered by the power supply and the power
-dissipated by every resistor. Is the power delivered by the power supply equal to the total power
-dissipated?
-We calculated RTH, IN, and VTH using the Thevenin-Norton theorems. We calculated values of 3.799 K&Omega;, 2.553 mA, and 9.701 V, respectively. We measured values of 3.777 K&Omega;, 2.58 mA, and 9.66 V. Therefore our measured and calculated values show little error. The largest difference is 0.041 V corresponding to VTH. Although there is minimal differences between these values, we accredit it to errors in equipment, non-ideal components, and user errors that we may have made unintentionally. 
+The equation for power is voltage multiplied by current. Using the measurements from the tables, this means that the power supplies power is 22.08W. The power dissipated by R1 is 15.6W. The power dissipated by R2 is 0.46W. The power dissipated by R3 is 0.66W. The power dissipated by R4 is 0.0561W. The power dissipated by R5 is 5.823W. The sum of the power dissipated by each resistor is 22.6W, being relatively equal to the power supplied by the DCPS.
 
-
+We calculated RTH, IN, and VTH using the Thevenin-Norton theorems. We calculated values of 3.799 K&Omega;, 2.553 mA, and 9.701 V, respectively. We measured values of 3.777 K&Omega;, 2.58 mA, and 9.66 V. Therefore, our measured and calculated values show little error. The largest difference is 0.041 V corresponding to VTH. Although there are minimal differences between these values, we accredit it to errors in equipment, non-ideal components, and user errors that we may have made unintentionally. 
 
 # Conclusion
 In this lab, we successfully measured the voltages and currents in both a self-soldered series circuit and a parallel circuit to verify Kirchhoff’s Voltage Law (KVL), Kirchhoff’s Current Law (KCL), and the principles of Thevenin’s and Norton’s theorems. The experimental results aligned well with the theoretical predictions, validating these fundamental circuit analysis methods. There were minimal differences between our measured values and those calculated with the various laws and theorems. However, we attribute these discrepancies to non-ideal circuit components, equipment, and user error. We developed useful essential soldering skills that will be prevalent in our future courses and careers, while understanding and verifying the laws and theorems that are emphasized in our class work.  
