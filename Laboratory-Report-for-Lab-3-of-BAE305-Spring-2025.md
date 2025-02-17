@@ -125,6 +125,8 @@ One 1K&Omega; Resistor, One 2.2&Omega; Resistor, One 270&Omega; Resistor, One LE
 | |Current Through (Switch On)|Current Through (Switch Off)|
 |LED1|11.68 mA|0.2 &mu;A|
 
+a)The following table shows the calculated value of current using our measured resistance and voltage from the previous part in Ohm's Law.
+
 **Table 2.A: Calculated Current for R1 of Part 1.1**
 |Component|Actual Resistance|Voltage Across (Switch On)|Calculated Current|
 |----------|----------|----------|----------|
@@ -151,6 +153,8 @@ One 1K&Omega; Resistor, One 2.2&Omega; Resistor, One 270&Omega; Resistor, One LE
 |LED1 (IC)|11.5 mA|0.2 &mu;A|
 |R2 (IB)|4.34 mA|0.2 &mu;A|
 
+a)The following table shows the calculated value of current using our measured resistance and voltage from the previous part in Ohm's Law.
+
 **Table 3.A: Calculated Current for R1 and R2 of Part 1.2**
 |Component|Actual Resistance|Voltage Across (Switch On)|Calculated Current|
 |----------|----------|----------|----------|
@@ -175,6 +179,14 @@ One 1K&Omega; Resistor, One 2.2&Omega; Resistor, One 270&Omega; Resistor, One LE
 |R2 (IB)|11.2 &mu;A|16.2 &mu;A|31.6 &mu;A|112.7 &mu;A|
 |Gain (IC/IB)| | | | |
 
+a)The following table shows the calculated value of current using our measured resistance and voltage from the previous part in Ohm's Law.
+
+**Table 4.A: Calculated Current for R1 and R2 of Part 1.3**
+|Component|Actual Resistance|Voltage Across (Bright LED)|Calculated Current|
+|----------|----------|----------|----------|
+|R1|267.7 &Omega;|2.84 V|10.6 mA|
+|R2|992 &Omega;|0.121 V|0.1219 mA|
+
 5. The results obtained for Part 1.4 for this lab are shown in the table below.
 
 **Table 5: Controlling Motor Current and Speed using a Transistor**
@@ -192,6 +204,14 @@ One 1K&Omega; Resistor, One 2.2&Omega; Resistor, One 270&Omega; Resistor, One LE
 |M1 (IC)|72.3 mA|64 mA|77.8 mA|100.9 mA|
 |R2 (IB)|0.52 mA|0.5 mA|0.59 mA|0.9 mA|
 |Gain (IC/IB)| | | | |
+
+a)The following table shows the calculated value of current using our measured resistance and voltage from the previous part in Ohm's Law.
+
+**Table 5.A: Calculated Current for R1 and R2 of Part 1.4**
+|Component|Actual Resistance|Voltage Across (Fast Motor)|Calculated Current|
+|----------|----------|----------|----------|
+|R1|2.7 &Omega;|0.214 V|79.26 mA|
+|R2|992 &Omega;|0.891 V|0.898 mA|
 
 
 # Discussion
