@@ -6,7 +6,7 @@ Welcome to the BAE305-SP25-Lab wiki!
 
 
 # Summary
-
+The goal of this lab is to better understand the role of diodes and transistors within a circuit. We observed how different orientations and incorporations of components altered the voltage and current of several circuits. We utilized a sliding switch, an LED, an electric motor, a diode, a transistor, and a potentiometer in order to draw conclusions about the expected behavior of each component in certain circumstances. We measured voltage at different terminals and voltage and current across components. These measurements allowed us to monitor the current, gain, and voltage with respect to voltage at different brightness and speeds.
 
 # Materials
 One 1K&Omega; Resistor, One 2.2&Omega; Resistor, One 270&Omega; Resistor, One LED, One sliding switch, One electric motor, One NTE 125 diode, One 1K&Omega; trimmer potentiometer, One TIP31C transistor
