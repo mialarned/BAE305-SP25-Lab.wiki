@@ -20,9 +20,13 @@ One 1K&Omega; Resistor, One 2.2&Omega; Resistor, One 270&Omega; Resistor, One LE
 
 1. b) The series circuit is built by soldering resistors and wires in place in a solder protoboard.
 
-![]()
+(![](https://raw.githubusercontent.com/mialarned/BAE305-SP25-Lab/refs/heads/main/IMG_2012.HEIC))
 <p align="center">
-*This image shows us soldering components to our protoboard*
+*This image shows *
+
+
+
+
 
 -One 1KΩ resistor, one 2.2KΩ resistor, and one 5.1KΩ resistor are connected in series on the protoboard with the majority of their ends leading out the back of the protoboard.
 
