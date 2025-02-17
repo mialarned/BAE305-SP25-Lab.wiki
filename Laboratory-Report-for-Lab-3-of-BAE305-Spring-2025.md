@@ -40,8 +40,9 @@ One 1K&Omega; Resistor, One 2.2&Omega; Resistor, One 270&Omega; Resistor, One LE
 <p align="center">
 *This image shows *
 
-
-
+![](https://raw.githubusercontent.com/mialarned/BAE305-SP25-Lab/refs/heads/main/IMG_2017.HEIC)
+<p align="center">
+*This image shows *
 
 -One 1KΩ resistor, one 2.2KΩ resistor, and one 5.1KΩ resistor are connected in series on the protoboard with the majority of their ends leading out the back of the protoboard.
 
@@ -51,9 +52,6 @@ One 1K&Omega; Resistor, One 2.2&Omega; Resistor, One 270&Omega; Resistor, One LE
 
 -The ends of the resistors and wires that stick out of the back of the protoboard are then soldered in place using the soldering station and solder.
 
-![]()
-<p align="center">
-*This image shows our series circuit from our Lab 2 Manual written by Carlos Jarro*
 
 1.1. The created series circuit is measured for voltage drop and current.
 
@@ -75,17 +73,12 @@ One 1K&Omega; Resistor, One 2.2&Omega; Resistor, One 270&Omega; Resistor, One LE
 
 -One set of wires stick out of the positive and negative labeled lanes on the breadboard that are connected to the resistors to allow connection to the DC power supply.
 
-![]()
-<p align="center">
-*This image shows our parallel circuit, from our Lab 2 Manual written by Carlos Jarro*
+
 
 2.1 The currents of the different labels on the circuit are measured.
 
 -The DC power supply is connected to the DMM to verify that the DCPS is within .1V of the stated voltage.
 
-![]()
-<p align="center">
-*This image shows the DC power supply being within 0.1V of the DMM measurement*
 
 -The DMM is connected in series between each of the nodes to measure the current at that label in the circuit.
 
