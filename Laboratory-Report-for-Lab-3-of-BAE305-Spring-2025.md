@@ -32,6 +32,9 @@ One 1K&Omega; Resistor, One 2.2&Omega; Resistor, One 270&Omega; Resistor, One LE
 <p align="center">
 *This image shows *
 
+![](https://raw.githubusercontent.com/mialarned/BAE305-SP25-Lab/refs/heads/main/IMG_2015.HEIC)
+<p align="center">
+*This image shows *
 
 
 
