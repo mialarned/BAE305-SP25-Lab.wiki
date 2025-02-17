@@ -187,7 +187,27 @@ a)The following table shows the calculated value of current using our measured r
 |R1|267.7 &Omega;|2.84 V|10.6 mA|
 |R2|992 &Omega;|0.121 V|0.1219 mA|
 
-5. The results obtained for Part 1.4 for this lab are shown in the table below.
+5. The following graphs illustrate the relationship between IC, IB, Gain,VCE, and Voltage input at the T6 terminal, outlined in Table 4. 
+
+**Graph 1: IC and IB vs Voltage Input at T6**
+
+<img width="470" alt="image" src="https://github.com/user-attachments/assets/585239eb-a8ec-4c5e-a828-0eb72806ff21" />
+
+*This graph illustrates the relationship between IC, IB, and Voltage Input at T6 from Part 1.3*
+
+**Graph 2: Gain vs Voltage Input at T6**
+
+<img width="477" alt="image" src="https://github.com/user-attachments/assets/439faf3b-a4cc-4458-8903-31ade48f236e" />
+
+*This graph illustrates the relationship between Gain and Voltage Input at T6 from Part 1.3*
+
+**Graph 3: VCE vs Voltage Input at T6**
+
+<img width="469" alt="image" src="https://github.com/user-attachments/assets/47e55560-3fb8-4bac-9a56-0fe1d8619928" />
+
+*This graph illustrates the relationship between VCE vs Voltage Input at T6 from Part 1.3*
+
+6. The results obtained for Part 1.4 for this lab are shown in the table below.
 
 **Table 5: Controlling Motor Current and Speed using a Transistor**
 |Test Point|Voltage (Slow Motor)|Voltage (Midpoint 1)|Voltage (Midpoint 2)|Voltage (Fast Motor)|
