@@ -4,19 +4,6 @@ Welcome to the BAE305-SP25-Lab wiki!
 * By: Mia Larned and Cooper Correa 
 * February 17,2025
 
-# Summary
-
-
-# Materials
-One 1K&Omega; Resistor, One 2.2&Omega; Resistor, One 270&Omega; Resistor, One LED, One sliding switch, One electric motor, One NTE 125 diode, One 1K&Omega; trimmer potentiometer, One TIP31C transistor
-
-# Assembly Procedures
-
-Welcome to the BAE305-SP25-Lab wiki!
-# Laboratory Report for Lab 3 of BAE305 Spring 2025
-# Lab 3 - Let's Switch: Transistors as Switches
-* By: Mia Larned and Cooper Correa 
-* February 17,2025
 
 # Summary
 
