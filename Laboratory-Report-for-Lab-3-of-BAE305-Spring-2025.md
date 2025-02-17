@@ -233,6 +233,27 @@ a)The following table shows the calculated value of current using our measured r
 |R1|2.7 &Omega;|0.214 V|79.26 mA|
 |R2|992 &Omega;|0.891 V|0.898 mA|
 
+7. The following graphs illustrate the relationship between IC, IB, Gain,VCE, and Voltage input at the T6 terminal, outlined in Table 5. 
+
+**Graph 4: IC and IB vs Voltage Input at T6**
+
+<img width="470" alt="image" src="https://github.com/user-attachments/assets/7cd80b66-3ab6-4709-8f38-b775c77b2685" />
+
+*This graph illustrates the relationship between IC, IB, and Voltage Input at T6 from Part 1.4*
+
+**Graph 5: Gain vs Voltage Input at T6**
+
+<img width="465" alt="image" src="https://github.com/user-attachments/assets/87cdd1ed-6cb6-414f-9e1b-d4bea7605d5a" />
+
+*This graph illustrates the relationship between Gain and Voltage Input at T6 from Part 1.4*
+
+**Graph 6: VCE vs Voltage Input at T6**
+
+<img width="461" alt="image" src="https://github.com/user-attachments/assets/8e55d768-e812-4e01-a990-dab16ff1fad9" />
+
+*This graph illustrates the relationship between VCE vs Voltage Input at T6 from Part 1.4*
+
+
 
 # Discussion
 Discussion Question 1: How does the current through the LED compare between circuits
