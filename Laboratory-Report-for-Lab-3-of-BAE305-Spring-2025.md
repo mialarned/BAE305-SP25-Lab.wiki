@@ -110,10 +110,8 @@ One 1K&Omega; Resistor, One 2.2&Omega; Resistor, One 270&Omega; Resistor, One LE
 **Table 2: Measurements in a Circuit with an LED Directly Connected to a Switch**
 |Test Point|Voltage (Switch On)|Voltage (Switch Off)|
 |----------|----------|----------|
-|T1|5 V|5 V|
 |T2|1.87 V|5 V|
 |T3|0 V|3.7 V|
-|T4|0 V|0 V|
 |Component|Voltage Across (Switch On)|Voltage Across (Switch Off)|
 |R1|3.12 V|0 V|
 |LED1|1.878 V|0 V|
@@ -133,13 +131,10 @@ a)The following table shows the calculated value of current using our measured r
 **Table 3: Measurements in a Circuit with an LED Connected Through a Transistor**
 |Test Point|Voltage (Switch On)|Voltage (Switch Off)|
 |----------|----------|----------|
-|T1|5 V|5 V|
 |T2|1.894 V|5 V|
 |T3|0.016 V|3.69 V|
-|T4|0 V|0 V|
 |T5|0.696 V|0 V|
 |T6|4.99 V|0 V|
-|T7|5 V|5 V|
 |Component|Voltage Across (Switch On)|Voltage Across (Switch Off)|
 |R1|3.094 V|0 V|
 |LED1|1.876 V|6.8 mV|
@@ -216,7 +211,7 @@ a)The following table shows the calculated value of current using our measured r
 |R1|0.163 V|0.145 V|0.17 V|0.214 V|
 |M1|0.733 V|2.788 V|3.52 V|4.5 V|
 |R2|0.518 V|0.489 V|0.581 V|0.891 V|
-| |Current Through (Dim LED)|Current Through (Midpoint 1)|Current Through (Midpoint 2)|Current Through (Bright LED)|
+| |Current Through (Slow Motor)|Current Through (Midpoint 1)|Current Through (Midpoint 2)|Current Through (Fast Motor)|
 |M1 (IC)|72.3 mA|64 mA|77.8 mA|100.9 mA|
 |R2 (IB)|0.52 mA|0.5 mA|0.59 mA|0.9 mA|
 |Gain (IC/IB)|139.04|128|131.86|112.11|
