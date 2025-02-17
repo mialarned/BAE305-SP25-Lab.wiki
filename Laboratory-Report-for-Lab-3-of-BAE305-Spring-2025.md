@@ -177,7 +177,7 @@ a)The following table shows the calculated value of current using our measured r
 | |Current Through (Dim LED)|Current Through (Midpoint 1)|Current Through (Midpoint 2)|Current Through (Bright LED)|
 |LED1 (IC)|0.94 mA|1.43 mA|2.93 mA|10.6 mA|
 |R2 (IB)|11.2 &mu;A|16.2 &mu;A|31.6 &mu;A|112.7 &mu;A|
-|Gain (IC/IB)| | | | |
+|Gain (IC/IB)|83.93|88.27|92.72|94.06|
 
 a)The following table shows the calculated value of current using our measured resistance and voltage from the previous part in Ohm's Law.
 
@@ -203,7 +203,7 @@ a)The following table shows the calculated value of current using our measured r
 | |Current Through (Dim LED)|Current Through (Midpoint 1)|Current Through (Midpoint 2)|Current Through (Bright LED)|
 |M1 (IC)|72.3 mA|64 mA|77.8 mA|100.9 mA|
 |R2 (IB)|0.52 mA|0.5 mA|0.59 mA|0.9 mA|
-|Gain (IC/IB)| | | | |
+|Gain (IC/IB)|139.04|128|131.86|112.11|
 
 a)The following table shows the calculated value of current using our measured resistance and voltage from the previous part in Ohm's Law.
 
