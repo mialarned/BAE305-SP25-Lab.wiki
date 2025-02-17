@@ -15,59 +15,59 @@ One 1K&Omega; Resistor, One 2.2&Omega; Resistor, One 270&Omega; Resistor, One LE
 
 1. a) Verify the three resistor values in the LED driving circuit using the DMM.
 
--The multimeter's leads is connected to both sides of each resistor.
+- The multimeter's leads is connected to both sides of each resistor.
 
--It is ensured that the multimeter was on the appropriate setting to measure resistance in Ohms.
+- It is ensured that the multimeter was on the appropriate setting to measure resistance in Ohms.
 
 1. b) Build an LED driving circuit is built by placing a resistor, wires, LED, and switch in place in a prototyping breadboard.
 
--The circuit is constructed as follows: a 5V powers supply is connected in series to the 270Ω resistor which is connected in series to the LED which is connected in series to the switch which is connected in series to ground.
+- The circuit is constructed as follows: a 5V powers supply is connected in series to the 270Ω resistor which is connected in series to the LED which is connected in series to the switch which is connected in series to ground.
 
 1.1 Measure the voltage through the test points of the circuit and measure the voltage and current through components within the circuit while the switch is both on and off.
 
--To measure the voltage at the test points, it is ensured that DMM is measuring volts. The black DMM probe is attached to the ground connector of the DCPS. From here, the red DMM probe is placed at test points before the resistor, between the resistor and LED, between the LED and the switch, and after the switch.
+- To measure the voltage at the test points, it is ensured that DMM is measuring volts. The black DMM probe is attached to the ground connector of the DCPS. From here, the red DMM probe is placed at test points before the resistor, between the resistor and LED, between the LED and the switch, and after the switch.
 
--To measure the voltage through the components, the DMM is placed in parallel with each component.
+- To measure the voltage through the components, the DMM is placed in parallel with each component.
 
--Only the current through the LED is measured and is measured by changing the DMM to measure amps and placing the DMM in series between the LED and the switch.
+- Only the current through the LED is measured and is measured by changing the DMM to measure amps and placing the DMM in series between the LED and the switch.
 
--All three steps above are done once with the switch on and again with the switch off. The switch's position can be determined as being on if the LED is on, and off is the LED if off.
+- All three steps above are done once with the switch on and again with the switch off. The switch's position can be determined as being on if the LED is on, and off is the LED if off.
 
 1.2 Build a circuit connecting an LED and a switch through a resistor. Measure the voltage through the test points of the circuit and measure the voltage and current through components within the circuit while the switch is both on and off.
 
 - The circuit is constructed by placing a 5V power supply in series to the 270Ω resistor which is in series with the LED which is in series with the collector end of the transistor. The 5V power supply is also connected in series to the switch which is in series with the 1KΩ resistor which is in series with the base of the transistor. The emitter of the transistor is connected to ground.
 
--To measure the voltage at the test points, it is ensured that DMM is measuring volts. The black DMM probe is attached to the ground connector of the DCPS. From here, the red DMM probe is placed at test points before the 270Ω resistor, between the 270Ω resistor and LED, between the LED and the transistor, after the emitter, between the transistor and 1KΩ resistor, between the 1kΩ resistor and switch, and before the switch.
+- To measure the voltage at the test points, it is ensured that DMM is measuring volts. The black DMM probe is attached to the ground connector of the DCPS. From here, the red DMM probe is placed at test points before the 270Ω resistor, between the 270Ω resistor and LED, between the LED and the transistor, after the emitter, between the transistor and 1KΩ resistor, between the 1kΩ resistor and switch, and before the switch.
 
--To measure the voltage through the components, the DMM is placed in parallel with each component other than the transistor.
+- To measure the voltage through the components, the DMM is placed in parallel with each component other than the transistor.
 
--Only the current through the LED and 1KΩ resistor is measured and is measured by changing the DMM to measure amps and placing the DMM in series between the LED and transistor and again between the transistor and 1KΩ resistor.
+- Only the current through the LED and 1KΩ resistor is measured and is measured by changing the DMM to measure amps and placing the DMM in series between the LED and transistor and again between the transistor and 1KΩ resistor.
 
--All of the last three steps above are done once with the switch on and again with the switch off. The switch's position can be determined as being on if the LED is on, and off if the LED is off.
+- All of the last three steps above are done once with the switch on and again with the switch off. The switch's position can be determined as being on if the LED is on, and off if the LED is off.
 
 1.3 Build a circuit connecting an LED and a potentiometer through a transistor to control the LED. Measure the voltage through the test points of the circuit and measure the voltage and current through components within the circuit while the LED is brightest, dimmest, and at two midpoints between the two.
 
 - The circuit is constructed by placing a 5V power supply in series to the 270Ω resistor which is in series with the LED which is in series with the collector end of the transistor. The 5V power supply is also connected in series to a potentiometer which is connected to ground but is also connected in series with the 1KΩ resistor which is in series with the base of the transistor. The emitter of the transistor is connected to ground.
 
--To measure the voltage at the test points, it is ensured that DMM is measuring volts. The black DMM probe is attached to the ground connector of the DCPS. From here, the red DMM probe is placed at test points before the 270Ω resistor, between the 270Ω resistor and LED, between the LED and the transistor, after the emitter, between the transistor and 1KΩ resistor, and between the 1kΩ resistor and the potentiometer.
+- To measure the voltage at the test points, it is ensured that DMM is measuring volts. The black DMM probe is attached to the ground connector of the DCPS. From here, the red DMM probe is placed at test points before the 270Ω resistor, between the 270Ω resistor and LED, between the LED and the transistor, after the emitter, between the transistor and 1KΩ resistor, and between the 1kΩ resistor and the potentiometer.
 
--To measure the voltage through the components, the DMM is placed in parallel with each component other than the transistor and potentiometer.
+- To measure the voltage through the components, the DMM is placed in parallel with each component other than the transistor and potentiometer.
 
--Only the current through the LED and 1KΩ resistor is measured and is measured by changing the DMM to measure amps and placing the DMM in series between the LED and transistor and again between the transistor and 1KΩ resistor.
+- Only the current through the LED and 1KΩ resistor is measured and is measured by changing the DMM to measure amps and placing the DMM in series between the LED and transistor and again between the transistor and 1KΩ resistor.
 
--All of the last three steps above are done once with the LED at each brightness level.
+- All of the last three steps above are done once with the LED at each brightness level.
 
 1.4 Build a circuit connecting a diode and motor in parallel and a potentiometer through a transistor to control the motor. Measure the voltage through the test points of the circuit and measure the voltage and current through components within the circuit while the Motor is fastest, slowest, and at two midpoints between the two.
 
 - The circuit is constructed by placing a 5V power supply in series to the 2.2KΩ resistor which is in series with the motor and diode that are parallel to one another which is in series with the collector end of the transistor. The 5V power supply is also connected in series to a potentiometer which is connected to ground but is also connected in series with the 1KΩ resistor which is in series with the base of the transistor. The emitter of the transistor is connected to ground.
 
--To measure the voltage at the test points, it is ensured that DMM is measuring volts. The black DMM probe is attached to the ground connector of the DCPS. From here, the red DMM probe is placed at test points before the 2.2KΩ resistor, between the 2,2KΩ resistor and parallel motor and diode, between the parallel motor and diode and the transistor, after the emitter, between the transistor and 1KΩ resistor, and between the 1kΩ resistor and the potentiometer.
+- To measure the voltage at the test points, it is ensured that DMM is measuring volts. The black DMM probe is attached to the ground connector of the DCPS. From here, the red DMM probe is placed at test points before the 2.2KΩ resistor, between the 2,2KΩ resistor and parallel motor and diode, between the parallel motor and diode and the transistor, after the emitter, between the transistor and 1KΩ resistor, and between the 1kΩ resistor and the potentiometer.
 
--To measure the voltage through the components, the DMM is placed in parallel with each component other than the transistor, potentiometer, and diode.
+- To measure the voltage through the components, the DMM is placed in parallel with each component other than the transistor, potentiometer, and diode.
 
--Only the current through the motor and 1KΩ resistor is measured and is measured by changing the DMM to measure amps and placing the DMM in series between the Motor and transistor and again between the transistor and 1KΩ resistor.
+- Only the current through the motor and 1KΩ resistor is measured and is measured by changing the DMM to measure amps and placing the DMM in series between the Motor and transistor and again between the transistor and 1KΩ resistor.
 
--All of the last three steps above are done once with the motor at each speed level.
+- All of the last three steps above are done once with the motor at each speed level.
 
 
 (![](https://raw.githubusercontent.com/mialarned/BAE305-SP25-Lab/refs/heads/main/IMG_2012.HEIC))
