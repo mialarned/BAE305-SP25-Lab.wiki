@@ -138,6 +138,11 @@ One 1K&Omega; Resistor, One 2.2&Omega; Resistor, One 270&Omega; Resistor, One LE
 | |Current Through (Switch On)|Current Through (Switch Off)|
 |LED1|11.68 mA|0.2 &mu;A|
 
+**Table 2.A: Calculated Current for R1 of Part 1.1**
+|Component|Actual Resistance|Voltage Across (Switch On)|Calculated Current|
+|----------|----------|----------|----------|
+|R1|267.7 &Omega;|3.12 V|11.65 mA|
+
 3. The results obtained for Part 1.2 for this lab are shown in the table below.
 
 **Table 3: Measurements in a Circuit with an LED Connected Through a Transistor**
@@ -158,6 +163,12 @@ One 1K&Omega; Resistor, One 2.2&Omega; Resistor, One 270&Omega; Resistor, One LE
 | |Current Through (Switch On)|Current Through (Switch Off)|
 |LED1 (IC)|11.5 mA|0.2 &mu;A|
 |R2 (IB)|4.34 mA|0.2 &mu;A|
+
+**Table 3.A: Calculated Current for R1 and R2 of Part 1.2**
+|Component|Actual Resistance|Voltage Across (Switch On)|Calculated Current|
+|----------|----------|----------|----------|
+|R1|267.7 &Omega;|3.094 V|11.5577 mA|
+|R2|992 &Omega;|4.31 V|4.344 mA|
 
 4. The results obtained for Part 1.3 for this lab are shown in the table below.
 
