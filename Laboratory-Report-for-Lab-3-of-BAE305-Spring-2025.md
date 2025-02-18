@@ -247,21 +247,9 @@ a)The following table shows the calculated value of current using our measured r
 
 
 # Discussion
-Discussion Question 1: How does the current through the LED compare between circuits
-1 and 2?
-Discussion Question 2: The datasheet mentions a maximum voltage drop (VCE) of 1.2V at
-saturation. We would like a much smaller value, such as the fraction of a volt that you
-measured in the first circuit across the switch, S1, when it is on. How does your
-measured VCE compare to the one listed in the datasheet? Do you think we are
-operating this transistor in the saturation region?
-
-Discussion Question 1: What is the voltage drop (VCE) across the transistor (Q1) when
-the motor is in the Fast setting? How does this compare with the circuit that drove the
-LED?
-Discussion Question 2: How much current is going through the motor in the Fast
-setting? How does this compare to the current that the LED circuit used? If the switch
-was only just barely able to meet the current requirements of the LED, could it support
-the motor directly or would the transistor switch be required?
+The change in current through the LED between circuits one and two is negligible. This is due to the power supply and resistance through the LED being the same between both circuits.
+The measured VCE from the second circuit was found to be 0.016V as seen in Table 3. This measurement is very close to the minimum of zero volts and far from the maximum of 1.2V. When the input voltage was switched in the second circuit (LED directly connected to the transistor), the transistor acted as an off switch. Because VCE was well below this voltage, the transistor was indeed operating in the saturation region. 
+As seen in Table 5, the voltage drop across the transistor in the fast setting was 0.263V. In Table 4, the voltage drop across the LED in the brightest setting was 0.143 V. Although the VCE of the motor circuit is close to double that of the LED circuit, the difference between these drops is still minimal due to them both being a fraction of a volt. 
 
 # Conclusion
 In conclusion, this lab provided valuable insights into the functionality and behavior of diodes and transistors within electronic circuits. By constructing and analyzing multiple circuit orientations, we were able to observe how transistors can effectively act as switches and how their usage influences voltage, current, and gain. Through our experiments, we confirmed that when an LED was connected directly to a switch, the current through the LED was directly controlled by the switch state. However, when introducing a transistor, we observed that the LED’s brightness and the motor’s speed could be regulated by varying the base current, demonstrating the transistor’s role as an amplifier and switch. Additionally, we noted that as the brightness or speed increased, the collector-emitter voltage (VCE) decreased, and the transistor’s gain remained relatively constant or slightly increased. Overall, this lab enhanced our understanding of transistor operation and switching applications, which are fundamental to circuit design
