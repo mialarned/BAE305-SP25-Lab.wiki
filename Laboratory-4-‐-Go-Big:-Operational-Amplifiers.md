@@ -6,11 +6,10 @@ Welcome to the BAE305-SP25-Lab wiki!
 
 
 # Summary
-The goal of this lab is to better understand the role of diodes and transistors within a circuit. We observed how different orientations and incorporations of components altered the voltage and current of several circuits. We utilized a sliding switch, an LED, an electric motor, a diode, a transistor, and a potentiometer in order to draw conclusions about the expected behavior of each component in certain circumstances. We measured voltage at different terminals and voltage and current across components. These measurements allowed us to monitor the current, gain, and voltage with respect to voltage at different brightness and speed levels. Based on our measurements, we verified that when an LED was connected directly to a switch, its current was solely determined by the switch's state. However, by introducing a transistor, we observed that adjusting the base current allowed us to control the LED’s brightness and the motor’s speed, highlighting the transistor’s function as both an amplifier and a switch.
-Additionally, we were able to see that the transistor gain increased or remained relatively constant at different brightness and speeds, whereas the collector-emitter voltage output decreased as brightness and speed increased. 
+
 
 # Materials
-One 1K&Omega; Resistor, One 2.2&Omega; Resistor, One 270&Omega; Resistor, One LED, One sliding switch, One electric motor, One NTE 125 diode, One 1K&Omega; trimmer potentiometer, One TIP31C transistor
+One Bread Board, One 1k&Omega; Resistor, One 4.7 k&Omega; Resistor, One 8.2k&Omega; Resistor, One 22k&Omega; Resistor, Two 68k&Omega; Resistor, One 220k&Omega; Resistor, One 330k&Omega; Resistor, One 1.5M&Omega; Resistor, One 1nF Capacitor, One 100nF Capacitor, One 1K&Omega; trimmer potentiometer, One LM741 Op Amp
 
 # Assembly Procedures
 
@@ -32,9 +31,9 @@ One 1K&Omega; Resistor, One 2.2&Omega; Resistor, One 270&Omega; Resistor, One LE
 
 - To measure the voltage at the test points, it is ensured that DMM is measuring volts. The black DMM probe is attached to the ground connector of the DCPS. From here, the red DMM probe is placed at test points before the resistor, between the resistor and LED, between the LED and the switch, and after the switch.
 
-![](https://raw.githubusercontent.com/mialarned/BAE305-SP25-Lab/refs/heads/main/IMG_2014.HEIC)
+![]()
 <p align="center">
-*This image shows us measuring the voltage across the component, R1.*
+*This image shows *
 
 - To measure the voltage through the components, the DMM is placed in parallel with each component.
 
@@ -46,9 +45,9 @@ One 1K&Omega; Resistor, One 2.2&Omega; Resistor, One 270&Omega; Resistor, One LE
 
 - The circuit is constructed by placing a 5V power supply in series to the 270Ω resistor which is in series with the LED which is in series with the collector end of the transistor. The 5V power supply is also connected in series to the switch which is in series with the 1KΩ resistor which is in series with the base of the transistor. The emitter of the transistor is connected to ground.
 
-![](https://raw.githubusercontent.com/mialarned/BAE305-SP25-Lab/refs/heads/main/IMG_2015.HEIC)
+![]()
 <p align="center">
-*This image shows the circuit discussed above.*
+*This image shows *
 
 - To measure the voltage at the test points, it is ensured that DMM is measuring volts. The black DMM probe is attached to the ground connector of the DCPS. From here, the red DMM probe is placed at test points before the 270Ω resistor, between the 270Ω resistor and LED, between the LED and the transistor, after the emitter, between the transistor and 1KΩ resistor, between the 1kΩ resistor and switch, and before the switch.
 
@@ -62,9 +61,9 @@ One 1K&Omega; Resistor, One 2.2&Omega; Resistor, One 270&Omega; Resistor, One LE
 
 - The circuit is constructed by placing a 5V power supply in series to the 270Ω resistor which is in series with the LED which is in series with the collector end of the transistor. The 5V power supply is also connected in series to a potentiometer which is connected to ground but is also connected in series with the 1KΩ resistor which is in series with the base of the transistor. The emitter of the transistor is connected to ground.
 
-![](https://raw.githubusercontent.com/mialarned/BAE305-SP25-Lab/refs/heads/main/IMG_2016.HEIC)
+![]()
 <p align="center">
-*This image shows the circuit discussed above.*
+*This image shows *
 
 - To measure the voltage at the test points, it is ensured that DMM is measuring volts. The black DMM probe is attached to the ground connector of the DCPS. From here, the red DMM probe is placed at test points before the 270Ω resistor, between the 270Ω resistor and LED, between the LED and the transistor, after the emitter, between the transistor and 1KΩ resistor, and between the 1kΩ resistor and the potentiometer.
 
@@ -78,9 +77,9 @@ One 1K&Omega; Resistor, One 2.2&Omega; Resistor, One 270&Omega; Resistor, One LE
 
 - The circuit is constructed by placing a 5V power supply in series to the 2.2KΩ resistor which is in series with the motor and diode that are parallel to one another which is in series with the collector end of the transistor. The 5V power supply is also connected in series to a potentiometer which is connected to ground but is also connected in series with the 1KΩ resistor which is in series with the base of the transistor. The emitter of the transistor is connected to ground.
 
-![](https://raw.githubusercontent.com/mialarned/BAE305-SP25-Lab/refs/heads/main/IMG_2017.HEIC)
+![]()
 <p align="center">
-*This image shows the circuit discussed above. *
+*This image shows *
 
 - To measure the voltage at the test points, it is ensured that DMM is measuring volts. The black DMM probe is attached to the ground connector of the DCPS. From here, the red DMM probe is placed at test points before the 2.2KΩ resistor, between the 2,2KΩ resistor and parallel motor and diode, between the parallel motor and diode and the transistor, after the emitter, between the transistor and 1KΩ resistor, and between the 1kΩ resistor and the potentiometer.
 
@@ -93,7 +92,9 @@ One 1K&Omega; Resistor, One 2.2&Omega; Resistor, One 270&Omega; Resistor, One LE
 
 # Test Equipment
 1. Fluke 87 V DMM
-2. DC Power Supply
+2. Two DC Power Supplies
+3. Function Generator
+4. Oscilloscope 
 
 # Test Results
 1. The table below shows the verification of resistor values using the DMM for Part 1.
@@ -184,19 +185,6 @@ a)The following table shows the calculated value of current using our measured r
 
 <img width="470" alt="image" src="https://github.com/user-attachments/assets/585239eb-a8ec-4c5e-a828-0eb72806ff21" />
 
-*This graph illustrates the relationship between IC, IB, and Voltage Input at T6 from Part 1.3*
-
-**Graph 2: Gain vs Voltage Input at T6**
-
-<img width="477" alt="image" src="https://github.com/user-attachments/assets/439faf3b-a4cc-4458-8903-31ade48f236e" />
-
-*This graph illustrates the relationship between Gain and Voltage Input at T6 from Part 1.3*
-
-**Graph 3: VCE vs Voltage Input at T6**
-
-<img width="469" alt="image" src="https://github.com/user-attachments/assets/47e55560-3fb8-4bac-9a56-0fe1d8619928" />
-
-*This graph illustrates the relationship between VCE vs Voltage Input at T6 from Part 1.3*
 
 6. The results obtained for Part 1.4 for this lab are shown in the table below.
 
@@ -224,32 +212,18 @@ a)The following table shows the calculated value of current using our measured r
 |R1|2.7 &Omega;|0.214 V|79.26 mA|
 |R2|992 &Omega;|0.891 V|0.898 mA|
 
-7. The following graphs illustrate the relationship between IC, IB, Gain,VCE, and Voltage input at the T6 terminal, outlined in Table 5. 
-
-**Graph 4: IC and IB vs Voltage Input at T6**
-
-<img width="470" alt="image" src="https://github.com/user-attachments/assets/7cd80b66-3ab6-4709-8f38-b775c77b2685" />
-
-*This graph illustrates the relationship between IC, IB, and Voltage Input at T6 from Part 1.4*
-
-**Graph 5: Gain vs Voltage Input at T6**
-
-<img width="465" alt="image" src="https://github.com/user-attachments/assets/87cdd1ed-6cb6-414f-9e1b-d4bea7605d5a" />
-
-*This graph illustrates the relationship between Gain and Voltage Input at T6 from Part 1.4*
-
-**Graph 6: VCE vs Voltage Input at T6**
-
-<img width="461" alt="image" src="https://github.com/user-attachments/assets/8e55d768-e812-4e01-a990-dab16ff1fad9" />
-
-*This graph illustrates the relationship between VCE vs Voltage Input at T6 from Part 1.4*
 
 
 
 # Discussion
-The change in current through the LED between circuits one and two is negligible. This is due to the power supply and resistance through the LED being the same between both circuits.
-The measured VCE from the second circuit was found to be 0.016V as seen in Table 3. This measurement is very close to the minimum of zero volts and far from the maximum of 1.2V. When the input voltage was switched in the second circuit (LED directly connected to the transistor), the transistor acted as an off switch. Because VCE was well below this voltage, the transistor was indeed operating in the saturation region. 
-As seen in Table 5, the voltage drop across the transistor in the fast setting was 0.263V. In Table 4, the voltage drop across the LED in the brightest setting was 0.143 V. Although the VCE of the motor circuit is close to double that of the LED circuit, the difference between these drops is still minimal due to them both being a fraction of a volt. 
+a. Compare the performance of each amplifier circuit to its expected theoretical performance with
+regard to gain.
+b. Comment on the limits of op-amp circuits with respect to maximum output voltage.
+c. Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the
+negative voltage performance?
+
+Did the integrating and differentiating circuits perform the mathematical operations expected?
+Explain.
+
 
 # Conclusion
-In conclusion, this lab provided valuable insights into the functionality and behavior of diodes and transistors within electronic circuits. By constructing and analyzing multiple circuit orientations, we were able to observe how transistors can effectively act as switches and how their usage influences voltage, current, and gain. Through our experiments, we confirmed that when an LED was connected directly to a switch, the current through the LED was directly controlled by the switch state. However, when introducing a transistor, we observed that the LED’s brightness and the motor’s speed could be regulated by varying the base current, demonstrating the transistor’s role as an amplifier and switch. Additionally, we noted that as the brightness or speed increased, the collector-emitter voltage (VCE) decreased, and the transistor’s gain remained relatively constant or slightly increased. Overall, this lab enhanced our understanding of transistor operation and switching applications, which are fundamental to circuit design
