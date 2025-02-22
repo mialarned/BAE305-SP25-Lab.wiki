@@ -23,9 +23,9 @@ One Bread Board, One 1k&Omega; Resistor, One 4.7 k&Omega; Resistor, One 8.2k&Ome
 
 - The circuit is constructed as follows: a 5V powers supply is connected in series to the 270Ω resistor which is connected in series to the LED which is connected in series to the switch which is connected in series to ground.
 
-![](https://raw.githubusercontent.com/mialarned/BAE305-SP25-Lab/refs/heads/main/IMG_2013.HEIC)
+![]()
 <p align="center">
-*This image shows the LED Driving Circuit*
+*This image shows *
 
 1.1 Measure the voltage through the test points of the circuit and measure the voltage and current through components within the circuit while the switch is both on and off.
 
