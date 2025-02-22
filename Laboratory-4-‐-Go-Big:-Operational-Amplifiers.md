@@ -1,4 +1,3 @@
-Welcome to the BAE305-SP25-Lab wiki!
 # Laboratory Report for Lab 4 of BAE305 Spring 2025
 # Lab 4 - Go Big: Operational Amplifiers
 * By: Mia Larned and Cooper Correa 
