@@ -37,11 +37,15 @@ One Bread Board, One 1k&Omega; Resistor, One 4.7 k&Omega; Resistor, One 8.2k&Ome
 *This image shows *
 
 
-![]()
+![](https://raw.githubusercontent.com/mialarned/BAE305-SP25-Lab/refs/heads/main/IMG_2067.HEIC)
 <p align="center">
 
 *This image shows *
 
+![](https://raw.githubusercontent.com/mialarned/BAE305-SP25-Lab/refs/heads/main/IMG_2067.HEIC)
+<p align="center">
+
+*This image shows *
 
 # Test Equipment
 1. Fluke 87 V DMM
