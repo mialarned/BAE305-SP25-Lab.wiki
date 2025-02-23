@@ -6,6 +6,7 @@
 
 # Summary
 
+The purpose of this lab was to learn about how operational amplifiers operate and their functionality in simple circuits. We constructed a variety of circuits involving unity, moderate, and high-gain inverting op amps, in order to calculate and compare theoretical gain versus experimental gain. We also constructed a voltage follower circuit, integrating op amp circuit, and differentiating op amp circuit. These circuits allowed us to monitor the mathematical qualities that op amps can employ. Through developing each circuit, we observed that our experimental results relatively aligned with our expected calculations with minimal error. We also demonstrated the graphical images of which the integrating and differentiating op amp displayed in order to visually analyze how they altered the input voltages. 
 
 # Materials
 One Bread Board, One 1k&Omega; Resistor, One 4.7 k&Omega; Resistor, One 8.2k&Omega; Resistor, One 22k&Omega; Resistor, Two 68k&Omega; Resistor, One 220k&Omega; Resistor, One 330k&Omega; Resistor, One 1.5M&Omega; Resistor, One 1nF Capacitor, One 100nF Capacitor, One 1K&Omega; trimmer potentiometer, One LM741 Op Amp
@@ -192,3 +193,5 @@ The integrating and differentiating circuits performed as their mathematical ope
 
 
 # Conclusion
+
+In conclusion, this lab successfully demonstrated the functionality and application of operational amplifiers in various circuits. By constructing circuits with unity, moderate, and high gain, as well as integrating and differentiating circuits, we were able to compare theoretical predictions with experimental results. Overall, the experimental gains closely aligned with the expected values, with only minimal discrepancies that can be attributed to real-world imperfections in the components. The op amp circuits performed as anticipated in their mathematical roles, with the integrating circuit producing expected waveforms and the differentiating circuit following the expected derivatives. These observations confirm the theoretical principles of op-amp behavior while highlighting the practical limitations of the LM741 op amp. Through this lab, we gained valuable insights into the behavior of op amps and their practical applications in electronics.
