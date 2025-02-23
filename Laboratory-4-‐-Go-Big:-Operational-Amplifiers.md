@@ -156,16 +156,19 @@ However, by our approximation, once the frequency increased to 20 kHz was when t
 
 7. The results obtained for Part 2.2 of this lab are shown in the pictures below.
 
-![]()
+![](https://raw.githubusercontent.com/mialarned/BAE305-SP25-Lab/refs/heads/main/IMG_2069.HEIC)
 <p align="center">
+
 *This image shows the sinusoidal input and output waveforms for the integrating op amp circuit.*
 
 ![](https://raw.githubusercontent.com/mialarned/BAE305-SP25-Lab/refs/heads/main/IMG_2070.HEIC)
 <p align="center">
+
 *This image shows the triangular input and output waveforms for the integrating op amp circuit.*
 
 ![](https://raw.githubusercontent.com/mialarned/BAE305-SP25-Lab/refs/heads/main/IMG_2071.HEIC)
 <p align="center">
+
 *This image shows the square input and output waveforms for the integrating op amp circuit.*
 
 8. 
