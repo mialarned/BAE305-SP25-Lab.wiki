@@ -98,12 +98,18 @@ One Bread Board, One 1k&Omega; Resistor, One 4.7 k&Omega; Resistor, One 8.2k&Ome
 # Test Results
 1. The table below shows the verification of resistor values using the DMM for Part 1.
 
-**Table 1: Real Values of the Resistors for Part 1**
-|Resistor (Nominal Value)|Actual Value (&Omega;)|
+**Table 1: Real Values of the Resistors for the Entire Lab**
+|Resistor (Nominal Value)|Actual Value (k&Omega;)|
 |----------|----------|
-|2.2 &Omega;|2.7|
-|270 &Omega;|267.7|
-|1000 &Omega;|992|
+|8.2 k&Omega;|8.07|
+|330 k&Omega;|333.3|
+|68 k&Omega;|66.4|
+|68 k&Omega;|67.4|
+|1500 k&Omega;|1486|
+|1 k&Omega;|0.992|
+|22 k&Omega;|21.63|
+|220 k&Omega;|218.5|
+|4.7 k&Omega;|4.68|
    
 2. The results obtained for Part 1.1 of this lab are shown in the table below.
 
