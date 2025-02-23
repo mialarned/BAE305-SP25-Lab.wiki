@@ -173,7 +173,12 @@ However, by our approximation, once the frequency increased to 20 kHz was when t
 
 As the frequency increases, the output voltage decreases while input voltage stays the same. As frequency decreases, the output voltage increases while the input voltage stays the same. 
 
-As voltage changes the graph's behavior changes significantly, as seen in the picture below. 
+As voltage changes the graph's behavior changes significantly, as seen in the pictures below. 
+
+![](https://raw.githubusercontent.com/mialarned/BAE305-SP25-Lab/refs/heads/main/IMG_2072%202.HEIC)
+<p align="center">
+
+*This image shows how the graph changes when the voltage input is 5 Volts in the integrating op amp circuit.*
 
 ![](https://raw.githubusercontent.com/mialarned/BAE305-SP25-Lab/refs/heads/main/IMG_2073.HEIC)
 <p align="center">
