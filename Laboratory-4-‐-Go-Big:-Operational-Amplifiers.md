@@ -181,14 +181,14 @@ As voltage increases, there are relatively no changes. However as voltage decrea
 *This image shows how the graph changes as voltage decreases in the differentiating op amp circuit.*
 
 # Discussion
-a. Compare the performance of each amplifier circuit to its expected theoretical performance with
-regard to gain.
-b. Comment on the limits of op-amp circuits with respect to maximum output voltage.
-c. Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the
-negative voltage performance?
 
-Did the integrating and differentiating circuits perform the mathematical operations expected?
-Explain.
+Part 1.2 involves the construction of the moderate gain inverting op amp circuit. This op amp ideally should have a gain of R2 divided by R1. According to the 330 k&Omega; resistor and 8.2k&Omega; resistor in the circuit the gain value should be 40.24. Our measurement utilizing the oscilloscope was 36.36. This value is not exactly that of which we calculated, however it is relatively close to it. Part 1.3 involves the high-gain inverting op amp circuit. This op amp should ideally have a gain of R2 divided by R1. Based on the resistors utilized in the circuit, the gain should be equivalent to 1500k&Omega; divided by 1k&Omega; or 1500. Using the oscilloscope, we measured the gain to be 1366.67. Although the value is not exactly the same as what we calculated, it is relatively close to it. 
+
+b. Comment on the limits of op-amp circuits with respect to maximum output voltage.
+
+Table 2 is indicative of the symmetry associated with the LM741 op amp. Although the results do not imply perfect symmetry, they do illustrate how the positive voltage performance is relatively equal to the negative voltage performance. They are not the same exact values, but they depict the expected behavior with minimal error. 
+
+The integrating and differentiating circuits performed as their mathematical operations were expected. As seen in the photos of step 7, the integrating op amp circuit yielded graphs that were the integrals of the particular form. For example, the integral of a sinusoidal wave is negative cosine, the integral of a triangular wave is a sinusoidal wave, and the integral of a square wave is a triangular wave. This is depicted in the images of the comparison between channel 1 and 2. The images under step 8 illustrate how the differentiating op amp circuit yielded graphs that were the derivative of the particular form. For example, the derivative of a sinusoidal wave is a cosine wave and the derivative of a triangle wave is a square wave. However, the derivative of a square wave is an impulse, but this circuit cannot do that because it’s real and the final picture shows what it illustrates instead.
 
 
 # Conclusion
