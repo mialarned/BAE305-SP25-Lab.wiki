@@ -134,108 +134,41 @@ One Bread Board, One 1k&Omega; Resistor, One 4.7 k&Omega; Resistor, One 8.2k&Ome
 
 *This graph illustrates the input and output voltage relationship in comparison to the expected gain.*
 
-|Component|Voltage Across (Switch On)|Voltage Across (Switch Off)|
-|R1|3.12 V|0 V|
-|LED1|1.878 V|0 V|
-|S1|0 V|0 V|
-| |Current Through (Switch On)|Current Through (Switch Off)|
-|LED1|11.68 mA|0.2 &mu;A|
+4. The results obtained for Part 1.2 of this lab are shown in the table below.
 
-a)The following table shows the calculated value of current using our measured resistance and voltage from the previous part in Ohm's Law.
-
-**Table 2.A: Calculated Current for R1 of Part 1.1**
-|Component|Actual Resistance|Voltage Across (Switch On)|Calculated Current|
-|----------|----------|----------|----------|
-|R1|267.7 &Omega;|3.12 V|11.65 mA|
-
-3. The results obtained for Part 1.2 for this lab are shown in the table below.
-
-**Table 3: Measurements in a Circuit with an LED Connected Through a Transistor**
-
-|Test Point|Voltage (Switch On)|Voltage (Switch Off)|
+**Table 3: Oscilloscope Measurements for the Moderate Gain Inverting Op Amp Circuit**
+|Measured Ch1 Max (V)|Measured Ch2 Max (V)|Gain|
 |----------|----------|----------|
-|T2|1.894 V|5 V|
-|T3|0.016 V|3.69 V|
-|T5|0.696 V|0 V|
-|T6|4.99 V|0 V|
-|Component|Voltage Across (Switch On)|Voltage Across (Switch Off)|
-|R1|3.094 V|0 V|
-|LED1|1.876 V|6.8 mV|
-|R2|4.31 V|0 V|
-|S1|0 V|4.52 V|
-| |Current Through (Switch On)|Current Through (Switch Off)|
-|LED1 (IC)|11.5 mA|0.2 &mu;A|
-|R2 (IB)|4.34 mA|0.2 &mu;A|
+|0.044|1.6|36.36|
 
-a)The following table shows the calculated value of current using our measured resistance and voltage from the previous part in Ohm's Law.
+5. The results obtained for Part 1.3 of this lab are shown in the table below.
 
-**Table 3.A: Calculated Current for R1 and R2 of Part 1.2**
-|Component|Actual Resistance|Voltage Across (Switch On)|Calculated Current|
-|----------|----------|----------|----------|
-|R1|267.7 &Omega;|3.094 V|11.5577 mA|
-|R2|992 &Omega;|4.31 V|4.344 mA|
+**Table 4: Oscilloscope Measurements for the High-Gain Inverting Op Amp Circuit**
+|Measured Ch1 Max (V)|Measured Ch2 Max (V)|Gain|
+|----------|----------|----------|
+|0.0048|6.56|1366.67|
 
-4. The results obtained for Part 1.3 for this lab are shown in the table below.
+6. The results obtained for Part 2.1 for this lab are listed below.
 
-**Table 4: Controlling LED Current Using a Transistor**
-|Test Point|Voltage (Dim LED)|Voltage (Midpoint 1)|Voltage (Midpoint 2)|Voltage (Bright LED)|
-|----------|----------|----------|----------|----------|
-|T2|4.74 V|4.62 V|4.20 V|2.18 V|
-|T3 (VCE)|2.935 V|2.755 V|2.28 V|0.143 V|
-|T5 (VBE)|0.564 V|0.576 V|0.596 V|0.631 V|
-|T6|0.577 V|0.593 V|0.628 V|0.741 V|
-|Component|Voltage Across (Dim LED)|Voltage Across (Midpoint 1)|Voltage Across (Midpoint 2)|Voltage Across (Bright LED)|
-|R1|0.244 V|0.381 V|0.798 V|2.84 V|
-|LED1|1.833 V|1.861 V|1.909 V|2.033 V|
-|R2|0 V|0.017 V|0.032 V|0.121 V|
-| |Current Through (Dim LED)|Current Through (Midpoint 1)|Current Through (Midpoint 2)|Current Through (Bright LED)|
-|LED1 (IC)|0.94 mA|1.43 mA|2.93 mA|10.6 mA|
-|R2 (IB)|11.2 &mu;A|16.2 &mu;A|31.6 &mu;A|112.7 &mu;A|
-|Gain (IC/IB)|83.93|88.27|92.72|94.06|
+Based on the input and output voltages collected, the gain is equivalent to 1. The oscilloscope graph illustrated channel 1 and 2 aligning completely. 
 
-a)The following table shows the calculated value of current using our measured resistance and voltage from the previous part in Ohm's Law.
+However, by our approximation, once the frequency increased to 20 kHz was when the amplitudes no longer aligned. This indicated the limit of the 741 op amp.
 
-**Table 4.A: Calculated Current for R1 and R2 of Part 1.3**
-|Component|Actual Resistance|Voltage Across (Bright LED)|Calculated Current|
-|----------|----------|----------|----------|
-|R1|267.7 &Omega;|2.84 V|10.6 mA|
-|R2|992 &Omega;|0.121 V|0.1219 mA|
+7. The results obtained for Part 2.2 of this lab are shown in the pictures below.
 
-5. The following graphs illustrate the relationship between IC, IB, Gain,VCE, and Voltage input at the T6 terminal, outlined in Table 4. 
+![]()
+<p align="center">
+*This image shows the sinusoidal input and output waveforms for the integrating op amp circuit.*
 
-**Graph 1: IC and IB vs Voltage Input at T6**
+![]()
+<p align="center">
+*This image shows the triangular input and output waveforms for the integrating op amp circuit.*
 
-<img width="470" alt="image" src="https://github.com/user-attachments/assets/585239eb-a8ec-4c5e-a828-0eb72806ff21" />
+![]()
+<p align="center">
+*This image shows the square input and output waveforms for the integrating op amp circuit.*
 
-
-6. The results obtained for Part 1.4 for this lab are shown in the table below.
-
-**Table 5: Controlling Motor Current and Speed using a Transistor**
-|Test Point|Voltage (Slow Motor)|Voltage (Midpoint 1)|Voltage (Midpoint 2)|Voltage (Fast Motor)|
-|----------|----------|----------|----------|----------|
-|T2|4.82 V|4.84 V|4.80 V|4.77 V|
-|T3 (VCE)|4.082 V|2.388 V|1.609 V|0.263 V|
-|T5 (VBE)|0.644 V|0.663 V|0.675 V|0.681 V|
-|T6|1.169 V|1.156 V|1.26 V|1.57 V|
-|Component|Voltage Across (Slow Motor)|Voltage Across (Midpoint 1)|Voltage Across (Midpoint 2)|Voltage Across (Fast Motor)|
-|R1|0.163 V|0.145 V|0.17 V|0.214 V|
-|M1|0.733 V|2.788 V|3.52 V|4.5 V|
-|R2|0.518 V|0.489 V|0.581 V|0.891 V|
-| |Current Through (Slow Motor)|Current Through (Midpoint 1)|Current Through (Midpoint 2)|Current Through (Fast Motor)|
-|M1 (IC)|72.3 mA|64 mA|77.8 mA|100.9 mA|
-|R2 (IB)|0.52 mA|0.5 mA|0.59 mA|0.9 mA|
-|Gain (IC/IB)|139.04|128|131.86|112.11|
-
-a)The following table shows the calculated value of current using our measured resistance and voltage from the previous part in Ohm's Law.
-
-**Table 5.A: Calculated Current for R1 and R2 of Part 1.4**
-|Component|Actual Resistance|Voltage Across (Fast Motor)|Calculated Current|
-|----------|----------|----------|----------|
-|R1|2.7 &Omega;|0.214 V|79.26 mA|
-|R2|992 &Omega;|0.891 V|0.898 mA|
-
-
-
+8. 
 
 # Discussion
 a. Compare the performance of each amplifier circuit to its expected theoretical performance with
