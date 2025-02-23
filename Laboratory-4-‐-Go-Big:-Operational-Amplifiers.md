@@ -164,7 +164,7 @@ However, by our approximation, once the frequency increased to 20 kHz was when t
 <p align="center">
 *This image shows the triangular input and output waveforms for the integrating op amp circuit.*
 
-![]()
+![](https://raw.githubusercontent.com/mialarned/BAE305-SP25-Lab/refs/heads/main/IMG_2071.HEIC)
 <p align="center">
 *This image shows the square input and output waveforms for the integrating op amp circuit.*
 
