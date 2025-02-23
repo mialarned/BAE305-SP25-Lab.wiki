@@ -111,13 +111,29 @@ One Bread Board, One 1k&Omega; Resistor, One 4.7 k&Omega; Resistor, One 8.2k&Ome
 |220 k&Omega;|218.5|
 |4.7 k&Omega;|4.68|
    
-2. The results obtained for Part 1.1 of this lab are shown in the table below.
+2. The results obtained for Part 1.a of this lab are shown in the table below.
 
-**Table 2: Measurements in a Circuit with an LED Directly Connected to a Switch**
-|Test Point|Voltage (Switch On)|Voltage (Switch Off)|
-|----------|----------|----------|
-|T2|1.87 V|5 V|
-|T3|0 V|3.7 V|
+**Table 2: Output Voltage Measurements for the Unity Gain Inverting Op Amp Circuit**
+|Voltage Input (V)|Voltage Output (V)|
+|----------|----------|
+|-15|14.24|
+|-14|14.22|
+|-12|12.20|
+|-5|5.08|
+|0|0|
+|5|-5.05|
+|12|-12.17|
+|14|-13.62|
+|15|-13.62|
+
+3. The results obtained for Part 1.b of this lab are shown in the graph below.
+
+**Graph 1: Input Voltage Versus Output Voltage**
+
+<img width="362" alt="image" src="https://github.com/user-attachments/assets/adc50214-b120-4596-9473-d1a0cc98a05c" />
+
+*This graph illustrates the input and output voltage relationship in comparison to the expected gain.*
+
 |Component|Voltage Across (Switch On)|Voltage Across (Switch Off)|
 |R1|3.12 V|0 V|
 |LED1|1.878 V|0 V|
@@ -135,6 +151,7 @@ a)The following table shows the calculated value of current using our measured r
 3. The results obtained for Part 1.2 for this lab are shown in the table below.
 
 **Table 3: Measurements in a Circuit with an LED Connected Through a Transistor**
+
 |Test Point|Voltage (Switch On)|Voltage (Switch Off)|
 |----------|----------|----------|
 |T2|1.894 V|5 V|
