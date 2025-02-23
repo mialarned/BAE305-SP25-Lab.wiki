@@ -173,6 +173,13 @@ However, by our approximation, once the frequency increased to 20 kHz was when t
 
 As the frequency increases, the output voltage decreases while input voltage stays the same. As frequency decreases, the output voltage increases while the input voltage stays the same. 
 
+As voltage changes the graph's behavior changes significantly, as seen in the picture below. 
+
+![](https://raw.githubusercontent.com/mialarned/BAE305-SP25-Lab/refs/heads/main/IMG_2072.HEIC)
+<p align="center">
+
+*This image shows how the graph changes as voltage decreases in the integrating op amp circuit.*
+
 8. The results obtained for Part 2.3 of this lab are shown in the pictures below.
 
 ![](https://raw.githubusercontent.com/mialarned/BAE305-SP25-Lab/refs/heads/main/IMG_2069.HEIC)
@@ -185,7 +192,7 @@ As the frequency increases, the output voltage decreases while input voltage sta
 
 *This image shows the triangular input and output waveforms for the differentiating op amp circuit.*
 
-![](https://raw.githubusercontent.com/mialarned/BAE305-SP25-Lab/refs/heads/main/IMG_2071.HEIC)
+![](https://raw.githubusercontent.com/mialarned/BAE305-SP25-Lab/refs/heads/main/IMG_2076.HEIC)
 <p align="center">
 
 *This image shows the square input and output waveforms for the differentiating op amp circuit.*
