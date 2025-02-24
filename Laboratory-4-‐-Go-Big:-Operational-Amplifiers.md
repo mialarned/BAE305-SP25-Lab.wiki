@@ -157,7 +157,7 @@ As voltage changes the graph's behavior changes significantly, as seen in the pi
 
 8. The results obtained for Part 2.3 of this lab are shown in the pictures below.
 
-![](https://raw.githubusercontent.com/mialarned/BAE305-SP25-Lab/refs/heads/main/IMG_2078.HEIC)
+![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2078.HEIC)
 <p align="center">
 
 *This image shows the sinusoidal input and output waveforms for the differentiating op amp circuit.*
