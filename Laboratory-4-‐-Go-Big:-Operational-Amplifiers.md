@@ -176,7 +176,7 @@ As frequency increases, output voltage increases and input voltage decreases. As
 
 As voltage increases, there are relatively no changes. However as voltage decreases the graph behaves differently. This is seen in the picture below. 
 
-![](https://raw.githubusercontent.com/mialarned/BAE305-SP25-Lab/refs/heads/main/IMG_2072.HEIC)
+![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2072.HEIC)
 <p align="center">
 
 *This image shows how the graph changes as voltage decreases in the differentiating op amp circuit.*
