@@ -19,7 +19,7 @@ One Bread Board, One 1k&Omega; Resistor, One 4.7 k&Omega; Resistor, One 8.2k&Ome
 *This image shows *
 
 
-![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2063%202.HEIC)
+![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2064.jpg)
 <p align="center">
 
 *This image shows *
