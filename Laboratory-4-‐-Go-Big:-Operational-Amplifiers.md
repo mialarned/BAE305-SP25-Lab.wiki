@@ -148,7 +148,8 @@ As voltage changes the graph's behavior changes significantly, as seen in the pi
 
 *This image shows how the graph changes when the voltage input is 15 Volts in the integrating op amp circuit.*
 
-![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2075.HEIC)
+
+![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2075.jpg)
 <p align="center">
 
 *This image shows how the graph changes when the voltage input is 20 Volts in the integrating op amp circuit.*
