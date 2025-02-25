@@ -133,7 +133,7 @@ As the frequency increases, the output voltage decreases while input voltage sta
 
 As voltage changes the graph's behavior changes significantly, as seen in the pictures below. 
 
-![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2072%202.HEIC)
+![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2072.jpg)
 <p align="center">
 
 *This image shows how the graph changes when the voltage input is 5 Volts in the integrating op amp circuit.*
