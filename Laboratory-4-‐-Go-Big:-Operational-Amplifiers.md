@@ -47,16 +47,6 @@ One Bread Board, One 1k&Omega; Resistor, One 4.7 k&Omega; Resistor, One 8.2k&Ome
 *This image shows *
 
 
-![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2069.jpg)
-<p align="center">
-
-*This image shows *
-
-![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2070.jpg)
-<p align="center">
-
-*This image shows *
-
 # Test Equipment
 1. Fluke 87 V DMM
 2. Two DC Power Supplies
@@ -124,17 +114,17 @@ However, by our approximation, once the frequency increased to 20 kHz was when t
 
 7. The results obtained for Part 2.2 of this lab are shown in the pictures below.
 
-![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2069.HEIC)
+![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2069.jpg)
 <p align="center">
 
 *This image shows the sinusoidal input and output waveforms for the integrating op amp circuit.*
 
-![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2070.HEIC)
+![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2070.jpg)
 <p align="center">
 
 *This image shows the triangular input and output waveforms for the integrating op amp circuit.*
 
-![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2071.HEIC)
+![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2071.jpg)
 <p align="center">
 
 *This image shows the square input and output waveforms for the integrating op amp circuit.*
