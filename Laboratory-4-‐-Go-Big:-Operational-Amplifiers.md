@@ -169,7 +169,8 @@ As voltage changes the graph's behavior changes significantly, as seen in the pi
 
 *This image shows the triangular input and output waveforms for the differentiating op amp circuit.*
 
-![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2076.HEIC)
+
+![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2076.jpg)
 <p align="center">
 
 *This image shows the square input and output waveforms for the differentiating op amp circuit.*
