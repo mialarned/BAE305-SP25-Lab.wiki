@@ -54,6 +54,10 @@ The multimeter's leads is connected to both sides of each resistor.
 
 *This image shows the circuit described above*
 
+4. a) a) The circuit is measured using an oscilloscope. The oscilloscope probes are connected to the input (beginning of 1KΩ resistor) and the output (end of 1.5MΩ resistor connected to the op amp output), and the probe grounds connected to ground.
+
+
+
 5. A voltage follower circuit is built by placing DC power supplies (one for positive and one for negative voltage), resistors, wires, and an op amp in place in a prototyping breadboard.
 
 - The circuit is constructed the same way as the last circuit was constructed with the only differences being that the 1KΩ that enters the inverting input is now 68KΩ, and the 1.5MKΩ resistor that connected the inverting input to the output is now a wire.
