@@ -13,6 +13,40 @@ One Bread Board, One 1k&Omega; Resistor, One 4.7 k&Omega; Resistor, One 8.2k&Ome
 
 # Assembly Procedures
 
+1. a) Verify the resistor values in the LED driving circuit using the DMM.
+The multimeter's leads is connected to both sides of each resistor.
+
+- It is ensured that the multimeter was on the appropriate setting to measure resistance in Ohms.
+
+2. A unity gain inverting op amp circuit is built by placing DC power supplies (one for positive and one for negative voltage), resistors, wires, an op amp, and potentiometer in place in a prototyping breadboard.
+
+- The circuit is constructed as follows: the positive DCPS is attached to the positive end of the potentiometer, the negative DCPS to the negative. The wiper of the potentiometer is attached to the inverting input of the op amp through use of a 68KΩ resistor. Another 68KΩ resistor connected the inverting input pin to the output pin of the op amp. The noninverting input is connected to ground. The V+ and V- pins are connected to their respective DCPS.
+
+2. a) The DMM is used to collect V0 vs. Vi data by connecting the positive probe of the DMM between the wiper and 68KΩ resistor and the negative probe to the output pin of the op amp. The potentiometer is adjusted to change the input voltages and the output voltage is recorded.
+
+3. A moderate gain inverting op amp circuit is built by placing DC power supplies (one for positive and one for negative voltage), resistors, wires, and an op amp in place in a prototyping breadboard.
+
+- The circuit is constructed the same way as the last circuit was constructed with the only differences being that the potentiometer has been removed from the circuit, the 68KΩ that enters the inverting input is now 8.2KΩ, and the 68KΩ resistor that connected the inverting input to the output is now 330KΩ.
+
+3. a) The circuit is measured using an oscilloscope. The oscilloscope probes are connected to the input (beginning of 8.2KΩ resistor) and the output (end of 330KΩ resistor connected to the op amp output), and the probe grounds connected to ground.
+
+4. A moderate gain inverting op amp circuit is built by placing DC power supplies (one for positive and one for negative voltage), resistors, wires, and an op amp in place in a prototyping breadboard.
+
+- The circuit is constructed the same way as the last circuit was constructed with the only differences being that the 8.2KΩ that enters the inverting input is now 1KΩ, and the 68KΩ resistor that connected the inverting input to the output is now 1.5MΩ.
+
+5. A voltage follower circuit is built by placing DC power supplies (one for positive and one for negative voltage), resistors, wires, and an op amp in place in a prototyping breadboard.
+
+- The circuit is constructed the same way as the last circuit was constructed with the only differences being that the 1KΩ that enters the inverting input is now 68KΩ, and the 1.5MKΩ resistor that connected the inverting input to the output is now a wire.
+
+6. An integrating op amp circuit is built by placing DC power supplies (one for positive and one for negative voltage), resistors, wires, a capacitor, and an op amp in place in a prototyping breadboard.
+
+- The circuit is constructed the same way as the last circuit was constructed with the only differences being that the 68KΩ that enters the inverting input is now 22KΩ, and the wire that connected the inverting input to the output is now a 220KΩ. A 1nF capacitor is connected in parallel to the 220KΩ resistor.
+
+7. A differentiating op amp circuit is built by placing DC power supplies (one for positive and one for negative voltage), resistors, wires, a capacitor, and an op amp in place in a prototyping breadboard.
+
+- The circuit is constructed the same way as the last circuit was constructed with the only differences being that the 22KΩ that enters the inverting input is now a 100nF capacitor, and the 220KΩ wire that connected the inverting input to the output is now 4.7KΩ.
+
+
 ![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2063.jpg)
 <p align="center">
 
