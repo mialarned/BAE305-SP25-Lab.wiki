@@ -40,7 +40,10 @@ The multimeter's leads is connected to both sides of each resistor.
 
 3. a) The circuit is measured using an oscilloscope. The oscilloscope probes are connected to the input (beginning of 8.2KΩ resistor) and the output (end of 330KΩ resistor connected to the op amp output), and the probe grounds connected to ground.
 
+![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2065.jpg)
+<p align="center">
 
+*This image shows the oscilloscope readings from the circuit*
 
 4. A moderate gain inverting op amp circuit is built by placing DC power supplies (one for positive and one for negative voltage), resistors, wires, and an op amp in place in a prototyping breadboard.
 
@@ -57,14 +60,6 @@ The multimeter's leads is connected to both sides of each resistor.
 7. A differentiating op amp circuit is built by placing DC power supplies (one for positive and one for negative voltage), resistors, wires, a capacitor, and an op amp in place in a prototyping breadboard.
 
 - The circuit is constructed the same way as the last circuit was constructed with the only differences being that the 22KΩ that enters the inverting input is now a 100nF capacitor, and the 220KΩ wire that connected the inverting input to the output is now 4.7KΩ.
-
-
-
-
-![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2064.jpg)
-<p align="center">
-
-*This image shows *
 
 
 ![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2065.jpg)
