@@ -22,6 +22,11 @@ The multimeter's leads is connected to both sides of each resistor.
 
 - The circuit is constructed as follows: the positive DCPS is attached to the positive end of the potentiometer, the negative DCPS to the negative. The wiper of the potentiometer is attached to the inverting input of the op amp through use of a 68KΩ resistor. Another 68KΩ resistor connected the inverting input pin to the output pin of the op amp. The noninverting input is connected to ground. The V+ and V- pins are connected to their respective DCPS.
 
+![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2063.jpg)
+<p align="center">
+
+*This image shows the circuit described above*
+
 2. a) The DMM is used to collect V0 vs. Vi data by connecting the positive probe of the DMM between the wiper and 68KΩ resistor and the negative probe to the output pin of the op amp. The potentiometer is adjusted to change the input voltages and the output voltage is recorded.
 
 3. A moderate gain inverting op amp circuit is built by placing DC power supplies (one for positive and one for negative voltage), resistors, wires, and an op amp in place in a prototyping breadboard.
@@ -50,7 +55,7 @@ The multimeter's leads is connected to both sides of each resistor.
 ![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2063.jpg)
 <p align="center">
 
-*This image shows *
+*This image shows the circuit described above*
 
 
 ![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2064.jpg)
