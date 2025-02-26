@@ -49,9 +49,19 @@ The multimeter's leads is connected to both sides of each resistor.
 
 - The circuit is constructed the same way as the last circuit was constructed with the only differences being that the 8.2KΩ that enters the inverting input is now 1KΩ, and the 68KΩ resistor that connected the inverting input to the output is now 1.5MΩ.
 
+![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2066.jpg)
+<p align="center">
+
+*This image shows the circuit described above*
+
 5. A voltage follower circuit is built by placing DC power supplies (one for positive and one for negative voltage), resistors, wires, and an op amp in place in a prototyping breadboard.
 
 - The circuit is constructed the same way as the last circuit was constructed with the only differences being that the 1KΩ that enters the inverting input is now 68KΩ, and the 1.5MKΩ resistor that connected the inverting input to the output is now a wire.
+
+![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2068.jpg)
+<p align="center">
+
+*This image shows the circuit described above*
 
 6. An integrating op amp circuit is built by placing DC power supplies (one for positive and one for negative voltage), resistors, wires, a capacitor, and an op amp in place in a prototyping breadboard.
 
@@ -60,29 +70,6 @@ The multimeter's leads is connected to both sides of each resistor.
 7. A differentiating op amp circuit is built by placing DC power supplies (one for positive and one for negative voltage), resistors, wires, a capacitor, and an op amp in place in a prototyping breadboard.
 
 - The circuit is constructed the same way as the last circuit was constructed with the only differences being that the 22KΩ that enters the inverting input is now a 100nF capacitor, and the 220KΩ wire that connected the inverting input to the output is now 4.7KΩ.
-
-
-![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2065.jpg)
-<p align="center">
-
-*This image shows *
-
-
-![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2066.jpg)
-<p align="center">
-
-*This image shows *
-
-![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2067.jpg)
-<p align="center">
-
-*This image shows *
-
-![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2068.jpg)
-<p align="center">
-
-*This image shows *
-
 
 # Test Equipment
 1. Fluke 87 V DMM
