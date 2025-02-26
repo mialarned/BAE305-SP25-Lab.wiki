@@ -98,7 +98,7 @@ The multimeter's leads is connected to both sides of each resistor.
 |220 k&Omega;|218.5|
 |4.7 k&Omega;|4.68|
    
-2. The results obtained for Part 1.a of this lab are shown in the table below.
+2. The results obtained for Part 2. a) of this lab are shown in the table below.
 
 **Table 2: Output Voltage Measurements for the Unity Gain Inverting Op Amp Circuit**
 |Voltage Input (V)|Voltage Output (V)|
@@ -113,7 +113,7 @@ The multimeter's leads is connected to both sides of each resistor.
 |14|-13.62|
 |15|-13.62|
 
-3. The results obtained for Part 1.b of this lab are shown in the graph below.
+3. The results obtained for Part 2. b) of this lab are shown in the graph below.
 
 **Graph 1: Input Voltage Versus Output Voltage**
 
@@ -121,27 +121,27 @@ The multimeter's leads is connected to both sides of each resistor.
 
 *This graph illustrates the input and output voltage relationship in comparison to the expected gain.*
 
-4. The results obtained for Part 1.2 of this lab are shown in the table below.
+4. The results obtained for Part 3 of this lab are shown in the table below.
 
 **Table 3: Oscilloscope Measurements for the Moderate Gain Inverting Op Amp Circuit**
 |Measured Ch1 Max (V)|Measured Ch2 Max (V)|Gain|
 |----------|----------|----------|
 |0.044|1.6|36.36|
 
-5. The results obtained for Part 1.3 of this lab are shown in the table below.
+5. The results obtained for Part 4 of this lab are shown in the table below.
 
 **Table 4: Oscilloscope Measurements for the High-Gain Inverting Op Amp Circuit**
 |Measured Ch1 Max (V)|Measured Ch2 Max (V)|Gain|
 |----------|----------|----------|
 |0.0048|6.56|1366.67|
 
-6. The results obtained for Part 2.1 for this lab are listed below.
+6. The results obtained for Part 5 for this lab are listed below.
 
 Based on the input and output voltages collected, the gain is equivalent to 1. The oscilloscope graph illustrated channel 1 and 2 aligning completely. 
 
 However, by our approximation, once the frequency increased to 20 kHz was when the amplitudes no longer aligned. This indicated the limit of the 741 op amp.
 
-7. The results obtained for Part 2.2 of this lab are shown in the pictures below.
+7. The results obtained for Part 6 of this lab are shown in the pictures below.
 
 ![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2069.jpg)
 <p align="center">
@@ -184,7 +184,7 @@ As voltage changes the graph's behavior changes significantly, as seen in the pi
 *This image shows how the graph changes when the voltage input is 20 Volts in the integrating op amp circuit.*
 
 
-8. The results obtained for Part 2.3 of this lab are shown in the pictures below.
+8. The results obtained for Part 7 of this lab are shown in the pictures below.
 
 
 ![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2078.jpg)
@@ -216,9 +216,9 @@ As voltage increases, there are relatively no changes. However as voltage decrea
 
 # Discussion
 
-Part 1.2 involves the construction of the moderate gain inverting op amp circuit. This op amp ideally should have a gain of R2 divided by R1. According to the 330 k&Omega; resistor and 8.2k&Omega; resistor in the circuit the gain value should be 40.24. Our measurement utilizing the oscilloscope was 36.36. This value is not exactly that of which we calculated, however it is relatively close to it. Part 1.3 involves the high-gain inverting op amp circuit. This op amp should ideally have a gain of R2 divided by R1. Based on the resistors utilized in the circuit, the gain should be equivalent to 1500k&Omega; divided by 1k&Omega; or 1500. Using the oscilloscope, we measured the gain to be 1366.67. Although the value is not exactly the same as what we calculated, it is relatively close to it. 
+Part 3 involves the construction of the moderate gain inverting op amp circuit. This op amp ideally should have a gain of R2 divided by R1. According to the 330 k&Omega; resistor and 8.2k&Omega; resistor in the circuit the gain value should be 40.24. Our measurement utilizing the oscilloscope was 36.36. This value is not exactly that of which we calculated, however it is relatively close to it. Part 4 involves the high-gain inverting op amp circuit. This op amp should ideally have a gain of R2 divided by R1. Based on the resistors utilized in the circuit, the gain should be equivalent to 1500k&Omega; divided by 1k&Omega; or 1500. Using the oscilloscope, we measured the gain to be 1366.67. Although the value is not exactly the same as what we calculated, it is relatively close to it. 
 
-b. Comment on the limits of op-amp circuits with respect to maximum output voltage.
+The output voltage of op-amps cannot exceed the supply voltage pins. Also op-amps have internal transistor values that prevent the output from reaching the exact supply voltage. Lastly, if the load draws too much current, the voltage may drop.
 
 Table 2 is indicative of the symmetry associated with the LM741 op amp. Although the results do not imply perfect symmetry, they do illustrate how the positive voltage performance is relatively equal to the negative voltage performance. They are not the same exact values, but they depict the expected behavior with minimal error. 
 
