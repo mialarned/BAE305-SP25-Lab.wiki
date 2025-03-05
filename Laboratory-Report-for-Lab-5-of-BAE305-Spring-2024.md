@@ -82,52 +82,6 @@ The multimeter's leads is connected to both sides of each resistor.
 # Test Results
 1. The table below shows the verification of resistor values using the DMM for Part 1.
 
-**Table 1: Real Values of the Resistors for the Entire Lab**
-|Resistor (Nominal Value)|Actual Value (k&Omega;)|
-|----------|----------|
-|8.2 k&Omega;|8.07|
-|330 k&Omega;|333.3|
-|68 k&Omega;|66.4|
-|68 k&Omega;|67.4|
-|1500 k&Omega;|1486|
-|1 k&Omega;|0.992|
-|22 k&Omega;|21.63|
-|220 k&Omega;|218.5|
-|4.7 k&Omega;|4.68|
-   
-2. The results obtained for Part 2. a) of this lab are shown in the table below.
-
-**Table 2: Output Voltage Measurements for the Unity Gain Inverting Op Amp Circuit**
-|Voltage Input (V)|Voltage Output (V)|
-|----------|----------|
-|-15|14.24|
-|-14|14.22|
-|-12|12.20|
-|-5|5.08|
-|0|0|
-|5|-5.05|
-|12|-12.17|
-|14|-13.62|
-|15|-13.62|
-
-3. The results obtained for Part 2. b) of this lab are shown in the graph below.
-
-4. The results obtained for Part 3 of this lab are shown in the table below.
-
-**Table 3: Oscilloscope Measurements for the Moderate Gain Inverting Op Amp Circuit**
-|Measured Ch1 Max (V)|Measured Ch2 Max (V)|Gain|
-|----------|----------|----------|
-|0.044|1.6|36.36|
-
-5. The results obtained for Part 4 of this lab are shown in the table below.
-
-**Table 4: Oscilloscope Measurements for the High-Gain Inverting Op Amp Circuit**
-|Measured Ch1 Max (V)|Measured Ch2 Max (V)|Gain|
-|----------|----------|----------|
-|0.0048|6.56|1366.67|
-
-
-
 
 
 
@@ -162,4 +116,5 @@ Connect the oscilloscope to the LED pin and observe and record what happens to t
 brightness when you turn the knob of the potentiometer.
 
 # Conclusion
+In this lab, we gained practical experience with Arduino programming and microcontroller systems. We learned how to control an LED with both digital and analog inputs, simulate analog signals using PWM, and use sensors like potentiometers and photoresistors to interact with our circuits. The hands-on experience with Arduino provided valuable insights into microcontroller programming and its real-world applications.
 
