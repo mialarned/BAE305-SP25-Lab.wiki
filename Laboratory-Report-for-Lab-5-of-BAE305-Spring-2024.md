@@ -20,6 +20,13 @@ One 330&Omega; Resistor, One 10k&Omega; Resistor, One Computer Running Arduino I
 *This image shows *
 
 
+![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2114.jpg)
+
+<p align="center">
+
+*This image shows *
+
+
 # Test Equipment
 1. Oscilloscope
 
