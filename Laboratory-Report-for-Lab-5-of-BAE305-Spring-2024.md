@@ -54,8 +54,11 @@ One 330&Omega; Resistor, One 10k&Omega; Resistor, One Computer Running Arduino I
 1. Part 1 is represented through the following code. The code turns an LED on for one second, then off for one second, repeatedly:
 
 void setup() 
+
 {
-  pinMode(LED_BUILTIN, OUTPUT);
+
+pinMode(LED_BUILTIN, OUTPUT);
+
 }
 
 <p align="center">
@@ -63,11 +66,15 @@ void setup()
 *The above portion of code is responsible setting up the function once you press reset or power the board. It also initializes the digital pin LED_BUILTIN as an output.*
 
 
-void loop() {
+void loop() 
+
+{
+  
   digitalWrite(LED_BUILTIN, HIGH);  
   delay(1000);                      
   digitalWrite(LED_BUILTIN, LOW);   
-  delay(1000);                      
+delay(1000);   
+                   
 }
 
 <p align="center">
@@ -79,19 +86,24 @@ void loop() {
 
 
 void setup() 
+
 {
 
   Serial.begin(9600);
+
 }
 
 *The first part of this code is responsible for starting the code when reset or power is pressed on the board. It also initializes serial communication at 9600 bits per second.*
 
 void loop() 
+
 {
- int sensorValue = analogRead(A0);
-  // print out the value you read:
+ 
+int sensorValue = analogRead(A0);
   Serial.println(sensorValue);
-  delay(1);
+delay(1);
+
+}
 
 *The above portion of code begins by creating a loop function which ensures that the code with run over and over again forever. It defines the integer variable "sensorValue" as the value read at analog pin 0. It then prints the value read into the Serial Monitor Window and stops for 1 second.*
 
@@ -111,29 +123,41 @@ After ensuring that the program was operating as expected, we added the followin
 void setup() 
 
 {
+
   pinMode(LED_BUILTIN, OUTPUT);
 
   Serial.begin(9600);
+
 }
 
 *The first part of this code is responsible for starting the code when reset or power is pressed on the board. It also initializes the digital pin LED_BUILT_IN as an output and initializes serial communication at 9600 bits per second.*
 
 void loop() 
 
-{int sensorValue = analogRead(A0);
+{
+
+int sensorValue = analogRead(A0);
 
   Serial.println(sensorValue);
-  delay(1);
+
+delay(1);
 
 *The above portion of code begins by creating a loop function which ensures that the code with run over and over again forever. It defines the integer variable "sensorValue" as the value read at analog pin 0. It then prints the value read in the Serial Monitor window and stops for 1 second.*
 
 if(analogRead(A0) <= 10) 
 
-{digitalWrite(LED_BUILTIN, HIGH);}
+{
+
+digitalWrite(LED_BUILTIN, HIGH);
+
+}
 
 else
+
 {
+
   digitalWrite(LED_BUILTIN, LOW);
+
 }
 }
 
@@ -146,6 +170,7 @@ void setup()
 {
 
   Serial.begin(9600);
+
 }
 
 *The first part of this code is responsible for starting the code when reset or power is pressed on the board. It also initializes serial communication at 9600 bits per second.*
@@ -158,7 +183,7 @@ void loop()
   int sensorValue = analogRead(A0);
   
   Serial.println(sensorValue);
-  delay(1);        
+delay(1);        
 
 *The above portion of code begins by creating a loop function which ensures that the code with run over and over again forever. It defines the integer variable "sensorValue" as the value read at analog pin 0. It then prints the value read in the Serial Monitor window and stops for 1 second.*
  
@@ -166,7 +191,8 @@ int mappedValue =  map(sensorValue, 0, 1023, 0, 255);
 
 analogWrite(11, mappedValue);
 Serial.println(sensorValue);
-  delay(1);        
+delay(1);   
+     
 }
 
 *The final portion of code identifies a variable, "mappedValue," to transition "sensorValue" to be between a range of 0 and 255 instead of 0 and 1023. This value is printed in the Serial Monitor window and a delay is initiated between reads to maintain stability.*
