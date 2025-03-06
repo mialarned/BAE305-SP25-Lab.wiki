@@ -73,6 +73,14 @@ One 330&Omega; Resistor, One 10k&Omega; Resistor, One Computer Running Arduino I
 
 *This image shows the code described above*
 
+4) The RedBoard, Arduino IDE, 330Ω resistor, LED, potentiometer, oscilloscope, and wires are utilized to control the LED with the potentiometer.
+
+4.1) The circuit from Part 2 is utilized. The LED pin is now connected to a pin that is PWM capable.
+
+4.2) In Arduino IDE, the voltage from the potentiometer is read and mapped, switching from a value from 0 to 1023 to a value from 0 to 255 using the function "map(value, fromLow, fromHigh, toLow, toHigh)". This mapped value is written to the LED pin using the function "analogWrite(pin, mappedvalue).
+
+4.3) The oscilloscope is connected to the circuit through the LED pin. In Arduino IDE, the signal is monitored, and, on the breadboard, the brightness of the LED is monitored.
+
 # Test Equipment
 1. Oscilloscope
 
