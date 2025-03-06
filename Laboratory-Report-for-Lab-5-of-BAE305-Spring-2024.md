@@ -13,39 +13,65 @@ One 330&Omega; Resistor, One 10k&Omega; Resistor, One Computer Running Arduino I
 
 # Assembly Procedures
 
+1) The RedBoard, Arduino IDE, 330Ω resistor, LED, and wires are utilized to blink the LED.
+
+1.1) The RedBoard and breadboard are screwed and taped, respectively, to the sparkfun base.
+
+1.2) The RedBoard is then connected to the computer via the usb cable from the sparkfun kit. Arduino IDE is downloaded and running on the connected computer.
+
+1.3) In Arduino IDE, the Arduino UNO is selected using the correct COM port. 
+
+1.4) In Arduino IDE, the blink file is open under the files, examples tab and downloaded.
+
+1.5) A 330Ω resistor and LED are connected in series to pin 13 on the RedBoard. The resistor is connected to pin 13, the long end of the LED is attached to the resistor, and the short end of the LED is attached to ground.
+
 ![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2113.jpg)
 
 <p align="center">
 
-*This image shows *
+*This image shows the circuit described above*
 
+1.6) In Arduino IDE, the code is rewritten to decrease the delay of the blinking of the LED until the LED appears to stay constantly illuminated.
 
+2) The RedBoard, Arduino IDE, 330Ω resistor, LED, potentiometer, and wires are utilized to control the LED with the potentiometer.
+
+2.1) The previous circuit is left as is. The potentiometer is connected to the RedBoard by connecting it the the 5V and Ground pins, and the variable resistance pin is connected to A0.
+ 
 ![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2114.jpg)
 
 <p align="center">
 
-*This image shows *
+*This image shows the circuit described above*
 
+2.2) In Arduino IDE, AnalogReadSerial is utilized to view the serial monitor outputs. The Baud Rate on the monitor is set to 9600bps.
 
+2.3) The code from Part 1 is combined with the AnalogReadSerial code to be able to control the LED blinking. In the code, the blinking time is set to be the value read from the potentiometer.
+
+3) The RedBoard, Arduino IDE, 330Ω resistor, 10kΩ resistor, LED, photoresistor, and wires are utilized to control the LED with the photoresistor.
+
+3.1) The previous circuit is left as is. The potentiometer is removed from the RedBoard and replaced by the phot resistor in series to with the 10kΩ resistor. The 5V pin is now connected to the photoresistor, the resistor is connected to ground, and a wire connects the node between the photoresistor and resistor to pin A0.
 
 ![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2116.jpg)
 
 <p align="center">
 
-*This image shows *
+*This image shows the circuit described above*
+
+3.2) Different objects are tested on their ability to block light from the photoresistor.
 
 ![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2117.jpg)
 
 <p align="center">
 
-*This image shows *
+*This image shows a hand using to block light from the photoresistor*
+
+3.3) In Arduino IDE, and if else statement is used so that the LED will only turn on when the brightness sensed by the photoresistor is low.
 
 ![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2118.jpg)
 
 <p align="center">
 
-*This image shows *
-
+*This image shows the code described above*
 
 # Test Equipment
 1. Oscilloscope
