@@ -5,7 +5,7 @@
 
 
 # Summary
-
+The purpose of this lab was to explore the use of the ultrasonic sensor for object detection and distance measurement. Additionally, we worked toward integrating the sensor with a motor driver to develop a system capable of avoiding collisions. In this lab, we worked with both analog and digital sensors, particularly focusing on the ultrasonic sensor, which uses echolocation to measure distance. We also used a motor driver and the Arduino platform to control the movement of the robot’s motors. The lab began with learning how to interface the ultrasonic sensor to measure distances. We, then, tested the system to understand its resolution and precision. Next, we developed code to control the movement of two motors, using a motor driver to control speed and direction. Finally, we worked toward constructing a code to halt the motors' motion when an obstacle was detected within a specified distance, simulating collision prevention. This hands-on exercise provided insight into how sensors can be utilized, especially in collision avoidance applications.
 
 # Materials
 One Redboard, One Ultrasonic Sensor, Two Motors, One Motor Driver, One Computer Running Arduino IDE
