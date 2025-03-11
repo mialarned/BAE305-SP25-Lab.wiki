@@ -8,7 +8,7 @@
 
 
 # Materials
-One 330&Omega; Resistor, One 10k&Omega; Resistor, One Computer Running Arduino IDE, One 10K&Omega; trimmer potentiometer, One Redboard, One Photoresistor, One LED
+One Redboard, One Ultrasonic Sensor, Two Motors, One Motor Driver, One Computer Running Arduino IDE
 
 # Assembly Procedures
 
@@ -80,13 +80,11 @@ One 330&Omega; Resistor, One 10k&Omega; Resistor, One Computer Running Arduino I
 
 4.3) The oscilloscope is connected to the circuit through the LED pin. In Arduino IDE, the signal is monitored, and, on the breadboard, the brightness of the LED is monitored.
 
-# Test Equipment
-1. Oscilloscope
 
 # Test Results
 1. Part 1 is represented through the following code. The code turns an LED on for one second, then off for one second, repeatedly:
 
-void setup() 
+~~~void setup() 
 
 {
 
@@ -227,7 +225,7 @@ Serial.println(sensorValue);
 delay(1);   
      
 }
-
+~~~
 *The final portion of code identifies a variable, "mappedValue," to transition "sensorValue" to be between a range of 0 and 255 instead of 0 and 1023. This value is printed in the Serial Monitor window and a delay is initiated between reads to maintain stability.*
 
 As we connected the circuit to the oscilloscope, we observed the relationship between the potentiometer's value and the display of the oscilloscope. The image below illustrates the output display generated when we turned the potentiometer knob, increasing it's value:
@@ -248,7 +246,10 @@ The image below illustrates the output display generated when we turned the pote
 
 
 # Discussion
-
-
+Part 1-
+a. What is the resolution of this sensing system?
+b. Try to move your obstacle by a millimeter and determine qualitatively how precise it is
+Part 2- 
+What is the minimum speed number for the motors to move forward?
 
 # Conclusion
