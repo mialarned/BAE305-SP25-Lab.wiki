@@ -15,6 +15,10 @@ One Redboard, One Ultrasonic Sensor, Two Motors, One Motor Driver, One Computer 
 
 ![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2168.jpg)
 
+
+![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2169.jpg)
+
+
 # Test Results
 1. Part 1 is represented through the following code. The code turns an LED on for one second, then off for one second, repeatedly:
 
