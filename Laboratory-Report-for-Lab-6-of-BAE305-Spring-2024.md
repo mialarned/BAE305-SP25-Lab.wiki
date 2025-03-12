@@ -21,7 +21,7 @@ One Redboard, One Ultrasonic Sensor, Two Motors, One Motor Driver, One Computer 
 ![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2170.jpg)
 
 # Test Results
-1.In Part 1 of our lab we measured distance using the Ultrasonic Sensor. The following code reads the distance value and prints it into the Serial Window:
+1. In Part 1 of our lab we measured distance using the Ultrasonic Sensor. The following code reads the distance value and prints it into the Serial Window:
 
 ~~~const int trigPin = 9;
 const int echoPin = 10;
