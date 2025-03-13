@@ -14,7 +14,7 @@ One Redboard, One Ultrasonic Sensor, Two Motors, One Motor Driver, One Computer 
 
 1) The ultrasonic sensor is connected to the RedBoard and used to sense detect distance through use of Arduino IDE.
 
-1.1 -The circuit is built in the RedBoard as follows:
+1.1 The circuit is built in the RedBoard as follows: Vcc to 5V, Trig to pin 11, Echo to pin 12, and Gnd to GND.
 
 ![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2168.jpg)
 
@@ -22,12 +22,19 @@ One Redboard, One Ultrasonic Sensor, Two Motors, One Motor Driver, One Computer 
 
 *This image shows the circuit described above*
 
+1.2 The RedBoard is connected to a computer running Arduino IDE.
+
+1.3 Code from "https://projecthub.arduino.cc/Isaac100/getting-started-with-the-hc-sr04-ultrasonic-sensor-7cabe1" to utilize the sensor to read the distance from the sensor and display it constantly on the computer.
+
+1.4 A ruler is used to test the accuracy of the sensor. It is most recommended to test the sensor by having it face a stationary object, such as a wall, to decrease discrepancies.
 
 ![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2169.jpg)
 
 <p align="center">
 
-*This image shows the circuit described above*
+*This image shows the sensor being tested for accuracy using a ruler*
+
+2. Motors are connected to the RedBoard with the ultrasonic sensor using a motor driver. The circuit is used to turn the motors until the sensor detects a certain distance.
 
 
 ![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2170.jpg)
