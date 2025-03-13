@@ -12,13 +12,29 @@ One Redboard, One Ultrasonic Sensor, Two Motors, One Motor Driver, One Computer 
 
 # Assembly Procedures
 
+1) The ultrasonic sensor is connected to the RedBoard and used to sense detect distance through use of Arduino IDE.
+
+1.1 -The circuit is built in the RedBoard as follows:
+
 ![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2168.jpg)
+
+<p align="center">
+
+*This image shows the circuit described above*
 
 
 ![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2169.jpg)
 
+<p align="center">
+
+*This image shows the circuit described above*
+
 
 ![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2170.jpg)
+
+<p align="center">
+
+*This image shows the circuit described above*
 
 # Test Results
 1. In Part 1 of our lab we measured distance using the Ultrasonic Sensor. The following code reads the distance value and prints it into the Serial Window:
