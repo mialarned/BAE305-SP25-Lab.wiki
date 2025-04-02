@@ -52,7 +52,17 @@ COULD YOU PASTE THE CODE HE GAVE HERE! I can't find it anywhere lol
 
 2.2 A new project was created titled, "Mia and Cooper Robot."
 
-2.3
+2.3 Under the Designer window, a button to initialize serial communication was inserted by dragging a button onto the screen in the orientation desired and naming it appropriately. 
+
+2.4 A label to display any communication string detected by the Arduino was inserted by dragging a label onto the screen and naming it appropriately.
+
+2.5 From the Connectivity section, Serial was clicked to insert a serial component.
+
+2.6 From the Sensors section, Clock was clicked to insert a clock component. 
+
+2.7 Under the Blocks window, the following blocks were inserted.
+
+
 
 
 
@@ -61,7 +71,13 @@ COULD YOU PASTE THE CODE HE GAVE HERE! I can't find it anywhere lol
 
 2. In Part 2 of our lab we were responsible for developing an app that could control each of the robot's functions on a smartphone.
 
+We found that the easiest way for the user to select speed and direction, was to have buttons for each of the directions associated with each particular speed. The following image shows our final app from the users' point of view. 
+
+![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2729.jpg)
+
 *This is the designer window outlook of the app, which gives an approximate view of what the user would see while using our app.*
+
+
 
 
 # Discussion
