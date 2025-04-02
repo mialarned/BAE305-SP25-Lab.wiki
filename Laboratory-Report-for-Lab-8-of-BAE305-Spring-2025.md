@@ -81,6 +81,7 @@ We found that the easiest way for the user to select speed and direction, was to
 In order for these buttons to do their expected tasks, we inserted these blocks into the Block window in addition to the initial blocks detailed in the Assembly Procedures.
 
 
+![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2727.jpg)
 
 
 # Discussion
