@@ -46,7 +46,7 @@ One Redboard, One Ultrasonic Sensor, Two Motors, One Motor Driver, One Battery P
 ~~~
 COULD YOU PASTE THE CODE HE GAVE HERE! I can't find it anywhere lol
 ~~~
-2) The app is developed.
+2) The initial app is developed.
 
 2.1 An account was created on the web-based application, "App Inventor 2."
 
@@ -62,8 +62,9 @@ COULD YOU PASTE THE CODE HE GAVE HERE! I can't find it anywhere lol
 
 2.7 Under the Blocks window, the following blocks were inserted.
 
+![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2726.jpg)
 
-
+*The exact orientation of these blocks was constructed by Dr. Jarro.*
 
 
 # Test Results
@@ -76,6 +77,8 @@ We found that the easiest way for the user to select speed and direction, was to
 ![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2729.jpg)
 
 *This is the designer window outlook of the app, which gives an approximate view of what the user would see while using our app.*
+
+In order for these buttons to do their expected tasks, we inserted these blocks into the Block window in addition to the initial blocks detailed in the Assembly Procedures.
 
 
 
