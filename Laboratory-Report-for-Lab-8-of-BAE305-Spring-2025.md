@@ -12,9 +12,9 @@ One Redboard, One Ultrasonic Sensor, Two Motors, One Motor Driver, One Battery P
 
 # Assembly Procedures
 
-1) The ultrasonic sensor is connected to the RedBoard and used to sense detect distance through use of Arduino IDE.
+1) The circuit from Lab 6 is developed to control both motors and measure distance using the Ultrasonic Sensor.
 
-1.1 The circuit is built in the RedBoard as follows: Vcc to 5V, Trig to pin 11, Echo to pin 12, and Gnd to GND.
+1.1 The circuit is built as follows: the ultrasonic sensor pins are inputted in 6 and 7. The motor driver is connected by connecting VM to VIN, VCC to 5V, GND to GND, A01 to the red wire of a motor, A02 to the black, B02 to a black of the other motor, and B01 to the red, PWMA to pin 11, AI2 to pin 12, AI1 to pin 13, STBY to 5V, BI1 to pin 8, BI2 to pin 9, and PWMB to pin 10.
 
 ![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2168.jpg)
 
@@ -24,36 +24,11 @@ One Redboard, One Ultrasonic Sensor, Two Motors, One Motor Driver, One Battery P
 
 1.2 The RedBoard is connected to a computer running Arduino IDE.
 
-1.3 Code from "https://projecthub.arduino.cc/Isaac100/getting-started-with-the-hc-sr04-ultrasonic-sensor-7cabe1" to utilize the sensor to read the distance from the sensor and display it constantly on the computer.
-
-1.4 A ruler is used to test the accuracy of the sensor. It is most recommended to test the sensor by having it face a stationary object, such as a wall, to decrease discrepancies.
-
-![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2169.jpg)
-
-<p align="center">
-
-*This image shows the sensor being tested for accuracy using a ruler*
-
-2) Motors are connected to the RedBoard with the ultrasonic sensor using a motor driver. The circuit is used to turn the motors until the sensor detects a certain distance.
-
-2.1 The circuit is constructed as follows: the ultrasonic sensor pins are moved to 6 and 7 from 11 and 12. The motor driver is connected by connecting VM to VIN, VCC to 5V, GND to GND, A01 to the red wire of a motor, A02 to the black, B02 to a black of the other motor, and B01 to the red, PWMA to pin 11, AI2 to pin 12, AI1 to pin 13, STBY to 5V, BI1 to pin 8, BI2 to pin 9, and PWMB to pin 10.
-
-![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2170.jpg)
-
-<p align="center">
-
-*This image shows the circuit described above*
-
-2.2 Code the circuit to move both of the motors using code from "https://learn.sparkfun.com/tutorials/sparkfun-inventors-kit-experiment-guide---v40/circuit-5b-remote-controlled-robot". 
-
-2.3 Re-write the code to have the motors turn at three different speeds depending on the users input.
-
-2.4 Test the motors to ensure they are still able to "turn directionally" while including the changes in speed.
-
-2.5 Combine the code from Part 1 to make the motors stop when the distance sensor measures a distance less than 10cm. The motors need to be able to run and then stop once the distance is detected. 
 
 # Test Results
-1. In Part 1 of our lab we measured distance using the Ultrasonic Sensor. The following code reads the distance value and prints it into the Serial Window:
+1. In Part 1 of our lab we were tasked with building the robot. This required both the construction of the appropriate circuit and the physical robot. Once we developed it, we had to ensure that the robot moved forwards, backwards, to the right, and to the left according to the commands inputted by the user. The given code by Dr. Carlos Jarro was utilized to fulfill these requirements. Using this we were able to measure the speed value required to make the entire car move. 
+
+2. 
 
 ~~~const int trigPin = 9;
 const int echoPin = 10;
@@ -63,5 +38,7 @@ float duration, distance;
 *In the first part of this code, both the Trig and Echo, connections to the Ultrasonic Sensor, are defined as the pins of which they are connected to. Additionally, "duration" and "distance" are declared as floats.*
 
 # Discussion
+
+In Lab 6, we determined that the minimum speed required to activate the motors was 28. However, when considering the minimum speed to move the complete car, we found that it was higher, at 100. While a speed of 28 was sufficient to make the motors run, it did not provide enough force to move the car itself. At a speed of 100, the motors generate enough power to overcome the resistance and allow the car to begin moving. This distinction highlights the importance of considering both motor activation and the overall movement of the car when determining the appropriate speed settings for optimal performance.
 
 # Conclusion
