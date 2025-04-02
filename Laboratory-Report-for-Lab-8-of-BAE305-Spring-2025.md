@@ -5,7 +5,7 @@
 
 
 # Summary
-The purpose of this lab was to 
+The purpose of Lab 8 was to explore the process of app development by creating an application to control a robot. In this lab, we built a robot using a Redboard, motors, an ultrasonic sensor, and a motor driver to move the robot in different directions while simultaneously measuring distance. We also developed an app using MIT App Inventor to control the robot's movements via a smartphone. This lab provided hands-on experience in both hardware assembly and software development, allowing us to bridge the gap between physical robotics and mobile application programming.
 
 # Materials
 One Redboard, One Ultrasonic Sensor, Two Motors, One Motor Driver, One Battery Pack, 3 Triple A Batteries, One Computer Running Arduino IDE, One Android Smartphone, One Cable to Connect Smartphone to Redboard, MIT App Inventor Application, Velcro, One Binder Clip, Two Wheels
@@ -84,8 +84,14 @@ In order for these buttons to do their expected tasks, we inserted these blocks 
 ![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2727.jpg)
 
 
+![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2728.jpg)
+
+*These blocks specify that when each button is clicked the robot will move that specific direction, "l," "r," "f," or "b," and that specific speed, 75, 100, or 200.*
+
+
 # Discussion
 
 In Lab 6, we determined that the minimum speed required to activate the motors was 28. However, when considering the minimum speed to move the complete car, we found that it was higher, at 100. While a speed of 28 was sufficient to make the motors run, it did not provide enough force to move the car itself. At a speed of 100, the motors generate enough power to overcome the resistance and allow the car to begin moving. This distinction highlights the importance of considering both motor activation and the overall movement of the car when determining the appropriate speed settings for optimal performance.
 
 # Conclusion
+In conclusion, Lab 8 successfully demonstrated the integration of hardware and software to control a robot using a smartphone app. By constructing the robot and ensuring it could move in multiple directions, we achieved the goal of controlling its movement based on user input. Additionally, the app developed in MIT App Inventor allowed us to interact with the robot remotely, specifying directions and speeds. This lab provided valuable insights into both the practical application of robotics and the development of mobile applications.
