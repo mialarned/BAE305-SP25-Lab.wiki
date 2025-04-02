@@ -8,7 +8,7 @@
 The purpose of this lab was to 
 
 # Materials
-One Redboard, One Ultrasonic Sensor, Two Motors, One Motor Driver, One Battery Pack, 3 Triple A Batteries, One Computer Running Arduino IDE, One Android Smartphone, One Cable to Connect Smartphone to Redboard, MIT App Inventor Application 
+One Redboard, One Ultrasonic Sensor, Two Motors, One Motor Driver, One Battery Pack, 3 Triple A Batteries, One Computer Running Arduino IDE, One Android Smartphone, One Cable to Connect Smartphone to Redboard, MIT App Inventor Application, Velcro, One Binder Clip, Two Wheels
 
 # Assembly Procedures
 
@@ -16,11 +16,23 @@ One Redboard, One Ultrasonic Sensor, Two Motors, One Motor Driver, One Battery P
 
 1.1 The circuit is built as follows: the ultrasonic sensor pins are inputted in 6 and 7. The motor driver is connected by connecting VM to VIN, VCC to 5V, GND to GND, A01 to the red wire of a motor, A02 to the black, B02 to a black of the other motor, and B01 to the red, PWMA to pin 11, AI2 to pin 12, AI1 to pin 13, STBY to 5V, BI1 to pin 8, BI2 to pin 9, and PWMB to pin 10.
 
-![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2168.jpg)
+![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2170.jpg)
 
 <p align="center">
 
-*This image shows the circuit described above*
+*This image shows the circuit described above.*
+
+1.2 Connect the both motors to either corner of the bottom of the Arduino board using velcro on both the board and the tops of the motors. Ensure that the motors moving dowels are facing outward.  
+
+1.3 Insert the batteries into the battery pack. 
+
+1.4 Connect the battery pack to the center of the bottom of the Arduino board securing with velcro on both the board and the bottom of the pack.
+
+1.5 Place the wheels into the motors moving dowels.
+
+1.6 Secure the binder clip to the Arduino board at the opposite end of the motors.
+
+
 
 1.2 The RedBoard is connected to a computer running Arduino IDE.
 
