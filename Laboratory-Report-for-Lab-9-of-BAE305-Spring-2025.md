@@ -328,7 +328,7 @@ void parseData() {      // split the data into its parts
 # Test Results
 1. In Part 1 of our lab we implemented a PID controller into our code from Lab 7. We added the following components to our code in order to use the distance detected by the ultrasonic sensor to manage the operations of the controller.
 
-~
+~~~
 #include <SoftwareSerial.h> #include <PID_v2.h>
 double setpoint = 25; 
 double measurement = 0.0; 
@@ -337,21 +337,21 @@ double Kp = 0.1;
 double Ki = 0; 
 double Kd = 0;
 PID myPID(&measurement, &output, &setpoint, Kp, Ki, Kd, DIRECT);
-~
+~~~
 We included this code prior to the setup function. It is responsible for setting up the PID controller using the PID_v2 library in an Arduino environment. The controller is configured to maintain a setpoint, of 25, with an initial measurement of 0.0. Only the proportional gain (Kp) is used, set to 0.1, while the integral (Ki) and derivative (Kd) gains are both set to 0. The PID object is initialized to calculate an output based on the difference between the setpoint and the measurement, which can then be used to control the motor. The SoftwareSerial library is also included but is not used in this specific snippet.
 
-~
+~~~
 myPID.SetTunings(Kp, Ki, Kd); 
 myPID.SetMode(AUTOMATIC);
-~
+~~~
 Within the setup loop, we included the above code.This portion of code configures and activates the PID controller. The SetTunings function is used to apply the previously defined PID gain values (Kp, Ki, Kd) to the controller. SetMode(AUTOMATIC) sets the PID controller to automatic mode, enabling it to begin calculating output values based on the current measurement and setpoint.
 
-~
+~~~
 myPID.Compute();
-~
+~~~
 The myPID.Compute() function runs the PID algorithm and calculates a new output value based on the current measurement and setpoint. We placed it inside the loop function so it is called regularly to continuously adjust the output and bring the system closer to the desired setpoint.
 
-~
+~~~
 Serial.print("Setpoint: "); 
 Serial.println(setpoint); 
 Serial.print("Measurement: "); 
@@ -364,11 +364,41 @@ Serial.print("Ki: ");
 Serial.println(Ki); 
 Serial.print("Kd: "); 
 Serial.println(Kd); 
-~
+~~~
 
-Also within the loop function, this section of the code prints information to the Serial Monitor. It displays the current setpoint, measurement, and calculated output value (referred to as newSpeed), along with the PID tuning parameters: Kp, Ki, and Kd. 2. In Part 2 of our lab we were responsible for developing an app that could control each of the robot's functions on a smartphone.
+Also within the loop function, this section of the code prints information to the Serial Monitor. It displays the current setpoint, measurement, and calculated output value (referred to as newSpeed), along with the PID tuning parameters: Kp, Ki, and Kd. 2. 
 
+2. In Part 2 of our lab, we utilized the PID controller to ensure that the robot could move forward and backward to maintain the desired distance. We accomplished this by incorporating the following components into our code. 
 
+~~~
+int error;
+int newSpeed;
+~~~
+Before calling any functions, at the very beginning of our code, before the setup function, we initialized new variables, error and newSpeed, in order to be able to utilize them later on.
+
+~~~
+error = setpoint - distance;
+~~~
+Within the loop function, we defined the error variable as the difference between the set point and distance measured by the ultrasonic sensor.
+
+~~~
+newSpeed = map(output, 0, 255, 100, 255);
+~~~
+This line, included after the loop function, maps the PID output value, which ranges from 0 to 255, to a new range between 100 and 255 and assigns it to newSpeed. This is done to ensure that the motor operates within a specific range, avoiding very low speeds that might be ineffective.
+
+~~~
+if (error > 0) 
+{ 
+rightMotor(-newSpeed); 
+leftMotor(newSpeed); 
+} 
+if (error < 0) 
+{ 
+rightMotor(newSpeed); 
+leftMotor(-newSpeed); 
+}
+~~~
+This section, included after the previous, controls the direction and speed of two motors based on the sign of the error. If the error is positive, the robot will move forward, as indicated by each motors' movement. If the error is negative, the robot will move backward.
 
 # Discussion
 
