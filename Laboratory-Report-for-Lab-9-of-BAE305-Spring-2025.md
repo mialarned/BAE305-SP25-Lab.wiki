@@ -320,11 +320,6 @@ void parseData() {      // split the data into its parts
 
 2.7 Under the Blocks window, the following blocks were inserted.
 
-![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2726.jpg)
-
-*The exact orientation of these blocks was constructed by Dr. Jarro.*
-
-
 # Test Results
 1. In Part 1 of our lab we implemented a PID controller into our code from Lab 7. We added the following components to our code in order to use the distance detected by the ultrasonic sensor to manage the operations of the controller.
 
