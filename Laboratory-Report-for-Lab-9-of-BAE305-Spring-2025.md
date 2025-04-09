@@ -5,7 +5,7 @@
 
 
 # Summary
-The purpose of Lab 9
+The purpose of Lab 9 was to implement a feedback control system using a Proportional-Integral-Derivative (PID) controller to maintain a robot at a fixed distance from an obstacle. By utilizing an ultrasonic sensor for distance measurement and motors for movement, the robot was programmed to respond dynamically to its surroundings. The PID controller calculated the error between a set target distance and the actual measured distance, using this error to determine how the robot should move to maintain the desired spacing. The lab focused on integrating the PID library into an Arduino sketch, tuning the controller parameters, and testing the robot's behavior in a real-world scenario.
 
 # Materials
 One Redboard, One Ultrasonic Sensor, Two Motors, One Motor Driver, One Battery Pack, 3 Triple A Batteries, One Computer Running Arduino IDE, Velcro, One Binder Clip, Two Wheels
@@ -402,7 +402,14 @@ This section, included after the previous, controls the direction and speed of t
 
 # Discussion
 
+The goal of this lab was to get the robot to keep a steady distance from an object, in this case, a wall. To do that, we used a PID controller, which stands for Proportional, Integral, and Derivative. These three parts work together to help the robot make smart decisions about how to move, based on how far away it is from the wall. The PID controller relies heavily on the "error," which is just the difference between where we want the robot to be (the setpoint) and where it actually is (the measurement from the ultrasonic sensor). If the robot is too far or too close, there’s an error, and the PID controller uses that to figure out how to adjust the motors. The proportional part (Kp) tells the robot to react based on how big the error is. So, the further it is from the target distance, the stronger the reaction. If the robot is just a little bit off, it moves slowly; if it's far off, it moves faster. This is why we saw the robot speeding up and slowing down depending on its distance from the wall. The integral part (Ki) helps fix small, steady errors over time. Whereas the derivative part (Kd) looks at how quickly the error is changing. It helps smooth things out and prevents the robot from reacting too suddenly or overshooting the target.
+
+Once the PID controller was integrated and the code uploaded to the Arduino, the robot successfully began responding to distance changes. The ultrasonic sensor provided continuous distance readings, which were used as input to the PID algorithm. As the robot moved closer to or further from the wall, it adjusted its speed and direction accordingly. The output was mapped to avoid very low motor speeds, ensuring consistent and responsive movement. During testing, the robot moved forward when it was too far from the wall and backward when it was too close, oscillating around the setpoint. Although there was some back-and-forth movement, the variation in speed showed that the PID controller was actively adjusting based on the magnitude of the error. With further tuning of the Kp, Ki, and Kd values, the system could potentially achieve smoother, more stable behavior.
+
+![](https://github.com/mialarned/BAE305-SP25-Lab/blob/main/IMG_2843.jpg)
+*This image shows how the robot was oriented towards the wall.*
 
 
 # Conclusion
 
+In this lab, we successfully used a PID controller to help our robot keep a set distance from a wall. By using the ultrasonic sensor to measure how far the robot was from the wall, and adjusting the motor speeds based on that distance, the robot was able to move forward and backward as needed. This lab helped us understand how feedback control works and gave us hands-on experience with using sensors and motors to solve a real-world problem.
