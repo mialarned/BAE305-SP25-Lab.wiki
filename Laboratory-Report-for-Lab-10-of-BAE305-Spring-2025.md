@@ -8,7 +8,7 @@
 The purpose of Lab 10 
 
 # Materials
-One Redboard, One Ultrasonic Sensor, Two Motors, One Motor Driver, One Battery Pack, 3 Triple A Batteries, One Computer Running Arduino IDE, Velcro, One Binder Clip, Two Wheels
+One Computer with access to Streamlit, a Python Compiler, and GitHub 
 
 # Assembly Procedures
 
@@ -42,7 +42,13 @@ myPID.SetMode(AUTOMATIC);" in the setup function.
 3.3 The code is tuned to not run into the object being measured for distance or too far from said object by adjusting the Kp, Ki, and Kd values.
 
 # Test Results
-1. In Part 1 of our lab we implemented a PID controller into our code from Lab 7. We added the following components to our code in order to use the distance detected by the ultrasonic sensor to manage the operations of the controller.
+1. In Part 1 of our lab, we were responsible for generating a Python function that accessed the water quality database, "station.csv," filtered for unique site names, and displayed their location information without duplication. We then created a map that visualized the location of each station in the database.
+
+
+
+2. In Part 2 of our lab, we were tasked with generating a Python function that accessed the database, "narrowresult.csv," filtered for a specific water quality characteristic, and plotted the data over time. Each monitoring site was to be represented as a separate line with a distinct color. We then had to modify the code to allow for the selection and visualization of two characteristics simultaneously.
+
+3. In Part 3 of our lab, we needed to develop a Streamlit web application that allowed users to upload the two water quality databases from Parts 1 and 2, search for a specific contaminant, and filter the data by value ranges and timeframes. The app also needed to update a map to display only the stations where the contaminant was detected within the selected criteria and also generated a trend plot over time for the contaminant at those locations. We set up the Streamlit environment via GitHub, deployed the app on Streamlit Community Cloud, and included a requirements.txt file to manage necessary Python libraries.
 
 # Discussion
 
